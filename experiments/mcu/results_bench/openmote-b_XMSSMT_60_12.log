@@ -1,0 +1,49 @@
+PKT 0 idx=0 c=60 len=27689 us=10440511 sha=45381 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2185 us=934556 sha=4062 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2217 us=810200 sha=3522 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2185 us=851694 sha=3702 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2249 us=851680 sha=3702 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2185 us=789538 sha=3432 dec=0 exp=0
+PKT 6 idx=6 c=1 len=2217 us=913764 sha=3972 dec=0 exp=0
+PKT 7 idx=7 c=0 len=2185 us=1017438 sha=4422 dec=0 exp=0
+PKT 8 idx=8 c=3 len=2281 us=810250 sha=3522 dec=0 exp=0
+PKT 9 idx=9 c=0 len=2185 us=789538 sha=3432 dec=0 exp=0
+PKT 10 idx=10 c=1 len=2217 us=872355 sha=3792 dec=0 exp=0
+PKT 11 idx=11 c=0 len=2185 us=810175 sha=3522 dec=0 exp=0
+STD 0 idx=1 len=27689 us=10523609 sha=45741 dec=0
+STD 1 idx=2 len=27689 us=10399079 sha=45201 dec=0
+STD 2 idx=3 len=27689 us=10440747 sha=45381 dec=0
+STD 3 idx=4 len=27689 us=10439916 sha=45381 dec=0
+STD 4 idx=5 len=27689 us=10378591 sha=45111 dec=0
+STD 5 idx=6 len=27689 us=10502687 sha=45651 dec=0
+STD 6 idx=7 len=27689 us=10606472 sha=46101 dec=0
+STD 7 idx=8 len=27689 us=10398452 sha=45201 dec=0
+STD 8 idx=9 len=27689 us=10378570 sha=45111 dec=0
+STD 9 idx=10 len=27689 us=10461237 sha=45471 dec=0
+STD 10 idx=11 len=27689 us=10399080 sha=45201 dec=0
+DHBS end run=0 board=openmote-b set=XMSSMT 60/12 pairs=11 std_mean_us=10448040 delta_mean_us=859198 std_mean_sha=45413 delta_mean_sha=3734 mismatches=0 stack_free=3904 stack_size=6144
+DHBS begin run=1 board=openmote-b set=XMSSMT 60/12 init=0 state=4224 rx_struct=4432 nstream=12 nstd=11
+PKT 0 idx=0 c=60 len=27689 us=10440512 sha=45381 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2185 us=934575 sha=4062 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2217 us=810200 sha=3522 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2185 us=851695 sha=3702 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2249 us=851679 sha=3702 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2185 us=789538 sha=3432 dec=0 exp=0
+PKT 6 idx=6 c=1 len=2217 us=913784 sha=3972 dec=0 exp=0
+PKT 7 idx=7 c=0 len=2185 us=1017438 sha=4422 dec=0 exp=0
+PKT 8 idx=8 c=3 len=2281 us=810249 sha=3522 dec=0 exp=0
+PKT 9 idx=9 c=0 len=2185 us=789538 sha=3432 dec=0 exp=0
+PKT 10 idx=10 c=1 len=2217 us=872336 sha=3792 dec=0 exp=0
+PKT 11 idx=11 c=0 len=2185 us=810195 sha=3522 dec=0 exp=0
+STD 0 idx=1 len=27689 us=10523607 sha=45741 dec=0
+STD 1 idx=2 len=27689 us=10399100 sha=45201 dec=0
+STD 2 idx=3 len=27689 us=10440728 sha=45381 dec=0
+STD 3 idx=4 len=27689 us=10439939 sha=45381 dec=0
+STD 4 idx=5 len=27689 us=10378591 sha=45111 dec=0
+STD 5 idx=6 len=27689 us=10502667 sha=45651 dec=0
+STD 6 idx=7 len=27689 us=10606489 sha=46101 dec=0
+STD 7 idx=8 len=27689 us=10398435 sha=45201 dec=0
+STD 8 idx=9 len=27689 us=10378590 sha=45111 dec=0
+STD 9 idx=10 len=27689 us=10461236 sha=45471 dec=0
+STD 10 idx=11 len=27689 us=10399101 sha=45201 dec=0
+DHBS end run=1 board=openmote-b set=XMSSMT 60/12 pairs=11 std_mean_us=10448043 delta_mean_us=859202 std_mean_sha=45413 delta_mean_sha=3734 mismatches=0 stack_free=3904 stack_size=6144

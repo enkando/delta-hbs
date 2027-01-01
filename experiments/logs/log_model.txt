@@ -1,0 +1,18 @@
+XMSS 10 2500 [2213, 2245, 2277, 2340, 2401, 2453]
+XMSSMT 20/2 4963 [2214, 2248, 2284, 2373, 2538, 3004]
+XMSSMT 40/4 9893 [2216, 2250, 2286, 2376, 2540, 3007]
+XMSSMT 60/12 27688 [2286, 2387, 2558, 3452, 4691, 5170]
+LMS H10 1452 [1167, 1199, 1231, 1294, 1355, 1407]
+HSS 2xH10 2964 [1169, 1202, 1237, 1315, 1434, 1721]
+HSS 4xH15 n24 4228 [693, 717, 741, 789, 838, 891]
+formula vs exact average: max rel. error 0.67%
+model vs simulation (packet + feedback bytes per sent packet):
+   0.35%  XMSSMT 60/12   ACK/1     10% bursts   sim   2465.3 model   2456.7
+   0.24%  XMSSMT 60/12   ACK/4     10% ind.     sim   2572.8 model   2578.9
+   0.18%  HSS 2xH10      ACK/4     10% bursts   sim   1243.6 model   1241.3
+   0.18%  XMSSMT 60/12   ACK/4     10% bursts   sim   2610.2 model   2605.6
+   0.16%  HSS 2xH10      ruler 4   10% ind.     sim   1285.1 model   1287.1
+   0.16%  HSS 2xH10      ruler 4   10% bursts   sim   1285.1 model   1287.1
+   0.16%  HSS 2xH10      ruler 4   1% ind.      sim   1285.1 model   1287.1
+   0.16%  XMSSMT 40/4    ACK/4     10% bursts   sim   2295.2 model   2291.6
+median 0.03% n 126

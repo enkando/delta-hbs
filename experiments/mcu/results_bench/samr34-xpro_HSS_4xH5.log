@@ -1,0 +1,113 @@
+PKT 0 idx=0 c=20 len=5340 us=3430336 sha=17719 dec=0 exp=0
+PKT 1 idx=1 c=0 len=1136 us=795886 sha=4111 dec=0 exp=0
+PKT 2 idx=2 c=1 len=1168 us=795893 sha=4111 dec=0 exp=0
+PKT 3 idx=3 c=0 len=1136 us=943897 sha=4876 dec=0 exp=0
+PKT 4 idx=4 c=2 len=1200 us=894574 sha=4621 dec=0 exp=0
+PKT 5 idx=5 c=0 len=1136 us=647875 sha=3346 dec=0 exp=0
+PKT 6 idx=6 c=1 len=1168 us=894572 sha=4621 dec=0 exp=0
+PKT 7 idx=7 c=0 len=1136 us=894557 sha=4621 dec=0 exp=0
+PKT 8 idx=8 c=3 len=1232 us=845243 sha=4366 dec=0 exp=0
+PKT 9 idx=9 c=0 len=1136 us=993236 sha=5131 dec=0 exp=0
+PKT 10 idx=10 c=1 len=1168 us=845236 sha=4366 dec=0 exp=0
+PKT 11 idx=11 c=0 len=1136 us=795888 sha=4111 dec=0 exp=0
+PKT 12 idx=12 c=2 len=1200 us=795889 sha=4111 dec=0 exp=0
+PKT 13 idx=13 c=0 len=1136 us=845231 sha=4366 dec=0 exp=0
+PKT 14 idx=14 c=1 len=1168 us=993243 sha=5131 dec=0 exp=0
+PKT 15 idx=15 c=0 len=1136 us=993237 sha=5131 dec=0 exp=0
+PKT 16 idx=16 c=4 len=1264 us=894561 sha=4621 dec=0 exp=0
+PKT 17 idx=17 c=0 len=1136 us=795888 sha=4111 dec=0 exp=0
+PKT 18 idx=18 c=1 len=1168 us=845232 sha=4366 dec=0 exp=0
+PKT 19 idx=19 c=0 len=1136 us=746556 sha=3856 dec=0 exp=0
+PKT 20 idx=20 c=2 len=1200 us=943901 sha=4876 dec=0 exp=0
+PKT 21 idx=21 c=0 len=1136 us=993237 sha=5131 dec=0 exp=0
+PKT 22 idx=22 c=1 len=1168 us=795895 sha=4111 dec=0 exp=0
+PKT 23 idx=23 c=0 len=1136 us=795889 sha=4111 dec=0 exp=0
+PKT 24 idx=24 c=3 len=1232 us=943897 sha=4876 dec=0 exp=0
+PKT 25 idx=25 c=0 len=1136 us=845228 sha=4366 dec=0 exp=0
+PKT 26 idx=26 c=1 len=1168 us=845234 sha=4366 dec=0 exp=0
+PKT 27 idx=27 c=0 len=1136 us=795889 sha=4111 dec=0 exp=0
+STD 0 idx=1 len=5340 us=3380991 sha=17464 dec=0
+STD 1 idx=2 len=5340 us=3380862 sha=17464 dec=0
+STD 2 idx=3 len=5340 us=3529008 sha=18229 dec=0
+STD 3 idx=4 len=5340 us=3479535 sha=17974 dec=0
+STD 4 idx=5 len=5340 us=3232985 sha=16699 dec=0
+STD 5 idx=6 len=5340 us=3479533 sha=17974 dec=0
+STD 6 idx=7 len=5340 us=3479673 sha=17974 dec=0
+STD 7 idx=8 len=5340 us=3430192 sha=17719 dec=0
+STD 8 idx=9 len=5340 us=3578347 sha=18484 dec=0
+STD 9 idx=10 len=5340 us=3430196 sha=17719 dec=0
+STD 10 idx=11 len=5340 us=3380996 sha=17464 dec=0
+STD 11 idx=12 len=5340 us=3380999 sha=17464 dec=0
+STD 12 idx=13 len=5340 us=3430337 sha=17719 dec=0
+STD 13 idx=14 len=5340 us=3578206 sha=18484 dec=0
+STD 14 idx=15 len=5340 us=3578354 sha=18484 dec=0
+STD 15 idx=16 len=5340 us=3479666 sha=17974 dec=0
+STD 16 idx=17 len=5340 us=3381002 sha=17464 dec=0
+STD 17 idx=18 len=5340 us=3430191 sha=17719 dec=0
+STD 18 idx=19 len=5340 us=3331661 sha=17209 dec=0
+STD 19 idx=20 len=5340 us=3529008 sha=18229 dec=0
+STD 20 idx=21 len=5340 us=3578345 sha=18484 dec=0
+STD 21 idx=22 len=5340 us=3380858 sha=17464 dec=0
+STD 22 idx=23 len=5340 us=3380993 sha=17464 dec=0
+STD 23 idx=24 len=5340 us=3529011 sha=18229 dec=0
+STD 24 idx=25 len=5340 us=3430336 sha=17719 dec=0
+STD 25 idx=26 len=5340 us=3430191 sha=17719 dec=0
+STD 26 idx=27 len=5340 us=3380999 sha=17464 dec=0
+DHBS end run=0 board=samr34-xpro set=HSS 4xH5 pairs=27 std_mean_us=3444906 delta_mean_us=859846 std_mean_sha=17794 delta_mean_sha=4441 mismatches=0 stack_free=4608 stack_size=6144
+DHBS begin run=1 board=samr34-xpro set=HSS 4xH5 init=0 state=1472 rx_struct=1488 nstream=28 nstd=27
+PKT 0 idx=0 c=20 len=5340 us=3430336 sha=17719 dec=0 exp=0
+PKT 1 idx=1 c=0 len=1136 us=795887 sha=4111 dec=0 exp=0
+PKT 2 idx=2 c=1 len=1168 us=795894 sha=4111 dec=0 exp=0
+PKT 3 idx=3 c=0 len=1136 us=943897 sha=4876 dec=0 exp=0
+PKT 4 idx=4 c=2 len=1200 us=894574 sha=4621 dec=0 exp=0
+PKT 5 idx=5 c=0 len=1136 us=647876 sha=3346 dec=0 exp=0
+PKT 6 idx=6 c=1 len=1168 us=894572 sha=4621 dec=0 exp=0
+PKT 7 idx=7 c=0 len=1136 us=894557 sha=4621 dec=0 exp=0
+PKT 8 idx=8 c=3 len=1232 us=845242 sha=4366 dec=0 exp=0
+PKT 9 idx=9 c=0 len=1136 us=993236 sha=5131 dec=0 exp=0
+PKT 10 idx=10 c=1 len=1168 us=845236 sha=4366 dec=0 exp=0
+PKT 11 idx=11 c=0 len=1136 us=795888 sha=4111 dec=0 exp=0
+PKT 12 idx=12 c=2 len=1200 us=795889 sha=4111 dec=0 exp=0
+PKT 13 idx=13 c=0 len=1136 us=845231 sha=4366 dec=0 exp=0
+PKT 14 idx=14 c=1 len=1168 us=993243 sha=5131 dec=0 exp=0
+PKT 15 idx=15 c=0 len=1136 us=993238 sha=5131 dec=0 exp=0
+PKT 16 idx=16 c=4 len=1264 us=894562 sha=4621 dec=0 exp=0
+PKT 17 idx=17 c=0 len=1136 us=795889 sha=4111 dec=0 exp=0
+PKT 18 idx=18 c=1 len=1168 us=845232 sha=4366 dec=0 exp=0
+PKT 19 idx=19 c=0 len=1136 us=746557 sha=3856 dec=0 exp=0
+PKT 20 idx=20 c=2 len=1200 us=943901 sha=4876 dec=0 exp=0
+PKT 21 idx=21 c=0 len=1136 us=993238 sha=5131 dec=0 exp=0
+PKT 22 idx=22 c=1 len=1168 us=795896 sha=4111 dec=0 exp=0
+PKT 23 idx=23 c=0 len=1136 us=795889 sha=4111 dec=0 exp=0
+PKT 24 idx=24 c=3 len=1232 us=943896 sha=4876 dec=0 exp=0
+PKT 25 idx=25 c=0 len=1136 us=845228 sha=4366 dec=0 exp=0
+PKT 26 idx=26 c=1 len=1168 us=845234 sha=4366 dec=0 exp=0
+PKT 27 idx=27 c=0 len=1136 us=795888 sha=4111 dec=0 exp=0
+STD 0 idx=1 len=5340 us=3380991 sha=17464 dec=0
+STD 1 idx=2 len=5340 us=3380863 sha=17464 dec=0
+STD 2 idx=3 len=5340 us=3529008 sha=18229 dec=0
+STD 3 idx=4 len=5340 us=3479535 sha=17974 dec=0
+STD 4 idx=5 len=5340 us=3232986 sha=16699 dec=0
+STD 5 idx=6 len=5340 us=3479533 sha=17974 dec=0
+STD 6 idx=7 len=5340 us=3479674 sha=17974 dec=0
+STD 7 idx=8 len=5340 us=3430192 sha=17719 dec=0
+STD 8 idx=9 len=5340 us=3578347 sha=18484 dec=0
+STD 9 idx=10 len=5340 us=3430197 sha=17719 dec=0
+STD 10 idx=11 len=5340 us=3380996 sha=17464 dec=0
+STD 11 idx=12 len=5340 us=3380999 sha=17464 dec=0
+STD 12 idx=13 len=5340 us=3430337 sha=17719 dec=0
+STD 13 idx=14 len=5340 us=3578207 sha=18484 dec=0
+STD 14 idx=15 len=5340 us=3578355 sha=18484 dec=0
+STD 15 idx=16 len=5340 us=3479665 sha=17974 dec=0
+STD 16 idx=17 len=5340 us=3381002 sha=17464 dec=0
+STD 17 idx=18 len=5340 us=3430191 sha=17719 dec=0
+STD 18 idx=19 len=5340 us=3331662 sha=17209 dec=0
+STD 19 idx=20 len=5340 us=3529009 sha=18229 dec=0
+STD 20 idx=21 len=5340 us=3578345 sha=18484 dec=0
+STD 21 idx=22 len=5340 us=3380858 sha=17464 dec=0
+STD 22 idx=23 len=5340 us=3380993 sha=17464 dec=0
+STD 23 idx=24 len=5340 us=3529010 sha=18229 dec=0
+STD 24 idx=25 len=5340 us=3430337 sha=17719 dec=0
+STD 25 idx=26 len=5340 us=3430192 sha=17719 dec=0
+STD 26 idx=27 len=5340 us=3380998 sha=17464 dec=0
+DHBS end run=1 board=samr34-xpro set=HSS 4xH5 pairs=27 std_mean_us=3444906 delta_mean_us=859847 std_mean_sha=17794 delta_mean_sha=4441 mismatches=0 stack_free=4608 stack_size=6144

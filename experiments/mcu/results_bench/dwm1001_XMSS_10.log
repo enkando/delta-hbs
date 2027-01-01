@@ -1,0 +1,161 @@
+main(): This is RIOT! (Version: 2025.10)
+DHBS begin run=0 board=dwm1001 set=XMSS 10 init=0 state=672 rx_struct=704 nstream=82 nstd=79
+PKT 0 idx=0 c=10 len=2501 us=283752 sha=3657 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2181 us=297721 sha=3837 dec=0 exp=0
+PKT 2 idxPKT 5 idx=5 c=0 len=2181 us=311697 sha=4017 dec=0 exp=0
+PKT 6 idx=6 c=1 len=2213 us=311691 sha=4017 dec=0 exp=0
+PKT 7 idx=7 c=0 len=2181 us=297713 sha=3837 dec=0 exp=0
+PKT 8 idx=8 c=3 len=2277 us=269773 sha=3477 dec=0 exp=0
+PKT 9 idx=9 c=0 len=2181 us=283743 sha=3657 dec=0 exp=0
+PKT 10 idx=10 c=1 len=2213 us=290726 sha=3747 dec=0 exp=0
+PKT 11 idx=11 c=0 len=2181 us=269752 sha=3477 dec=0 exp=0
+PKT 12 idx=12 c=2 len=2245 us=262769 sha=3387 dec=0 exp=0
+PKT 13 idx=13 c=0 len=2181 us=297710 sha=3837 dec=0 exp=0
+PKT 14 idx=14 c=1 len=2213 us=262769 sha=3387 dec=0 exp=0
+PKT 15 idx=15 c=0 len=2181 us=290721 sha=3747 dec=0 exp=0
+PKT 16 idx=16 c=4 len=2309 us=262771 sha=3387 dec=0 exp=0
+PKT 17 idx=17 c=0 len=2181 us=227817 sha=2937 dec=0 exp=0
+PKT 18 idx=18 c=1 len=2213 us=283736 sha=3657 dec=0 exp=0
+PKT 19 idx=19 c=0 len=2181 us=318677 sha=4107 dec=0 exp=0
+PKT 20 idx=20 c=2 len=2245 us=297714 sha=3837 dec=0 exp=0
+PKT 21 idx=21 c=0 len=2181 us=283731 sha=3657 dec=0 exp=0
+PKT 22 idx=22 c=1 len=2213 us=297714 sha=3837 dec=0 exp=0
+PKT 23 idx=23 c=0 len=2181 us=290721 sha=3747 dec=0 exp=0
+PKT 24 idx=24 c=3 len=2277 us=318683 sha=4107 dec=0 exp=0
+PKT 25 idx=25 c=0 len=2181 us=290721 sha=3747 dec=0 exp=0
+PKT 26 idx=26 c=1 len=2213 us=283737 sha=3657 dec=0 exp=0
+PKT 27 idx=27 c=0 len=2181 us=290721 sha=3747 dec=0 exp=0
+PKT 28 idx=28 c=2 len=2245 us=276748 sha=3567 dec=0 exp=0
+PKT 29 idx=29 c=0 len=2181 us=262754 sha=3387 dec=1 exp=1
+PKT 30 idx=30 c=1 len=2213 us=318681 sha=4107 dec=0 exp=0
+PKT 31 idx=31 c=0 len=2181 us=325666 sha=4197 dec=0 exp=0
+PKT 32 idx=32 c=5 len=2341 us=311684 sha=4017 dec=1 exp=1
+PKT 33 idx=33 c=5 len=2341 us=290722 sha=3747 dec=0 exp=0
+PKT 34 idx=34 c=1 len=2213 us=255780 sha=3297 dec=0 exp=0
+PKT 35 idx=35 c=0 len=2181 us=290721 sha=3747 dec=0 exp=0
+PKT 36 idx=36 c=2 len=2245 us=297714 sha=3837 dec=0 exp=0
+PKT 37 idx=37 c=0 len=2181 us=290720 sha=3747 dec=0 exp=0
+PKT 38 idx=38 c=1 len=2213 us=269760 sha=3477 dec=0 exp=0
+PKT 39 idx=39 c=0 len=2181 us=269754 sha=3477 dec=0 exp=0
+PKT 40 idx=40 c=3 len=2277 us=290726 sha=3747 dec=0 exp=0
+PKT 41 idx=41 c=0 len=2181 us=297709 sha=3837 dec=0 exp=0
+PKT 42 idx=42 c=1 len=2213 us=283736 sha=3657 dec=0 exp=0
+PKT 43 idx=43 c=0 len=2181 us=311688 sha=4017 dec=0 exp=0
+PKT 44 idx=44 c=2 len=2245 us=311692 sha=4017 dec=0 exp=0
+PKT 45 idx=45 c=0 len=2181 us=318677 sha=4107 dec=0 exp=0
+PKT 46 idx=46 c=1 len=2213 us=325672 sha=4197 dec=0 exp=0
+PKT 47 idx=47 c=0 len=2181 us=297710 sha=3837 dec=0 exp=0
+PKT 48 idx=48 c=4 len=2309 us=262771 sha=3387 dec=0 exp=0
+PKT 49 idx=49 c=0 len=2181 us=311687 sha=4017 dec=0 exp=0
+PKT 50 idx=50 c=1 len=2213 us=325670 sha=4197 dec=0 exp=0
+PKT 51 idx=51 c=0 len=2181 us=283731 sha=3657 dec=0 exp=0
+PKT 52 idx=52 c=2 len=2245 us=297714 sha=3837 dec=0 exp=0
+PKT 53 idx=53 c=0 len=2181 us=297709 sha=3837 dec=0 exp=0
+PKT 54 idx=54 c=1 len=2213 us=290725 sha=3747 dec=0 exp=0
+PKT 55 idx=55 c=0 len=2181 us=283732 sha=3657 dec=0 exp=0
+PKT 56 idx=56 c=3 len=2277 us=290727 sha=3747 dec=0 exp=0
+PKT 57 idx=57 c=0 len=2181 us=248785 sha=3207 dec=0 exp=0
+PKT 58 idx=58 c=1 len=2213 us=269758 sha=3477 dec=0 exp=0
+PKT 59 idx=59 c=0 len=2181 us=318678 sha=4107 dec=0 exp=0
+PKT 60 idx=60 c=2 len=2245 us=283737 sha=3657 dec=0 exp=0
+PKT 61 idx=61 c=0 len=2181 us=325666 sha=4197 dec=0 exp=0
+PKT 62 idx=62 c=1 len=2213 us=269757 sha=3477 dec=0 exp=0
+PKT 63 idx=63 c=0 len=2181 us=283731 sha=3657 dec=0 exp=0
+PKT 64 idx=64 c=6 len=2373 us=318684 sha=4107 dec=0 exp=0
+PKT 65 idx=65 c=0 len=2181 us=290720 sha=3747 dec=0 exp=0
+PKT 66 idx=66 c=1 len=2213 us=297715 sha=3837 dec=0 exp=0
+PKT 67 idx=67 c=0 len=2181 us=311689 sha=4017 dec=0 exp=0
+PKT 68 idx=68 c=2 len=2245 us=276747 sha=3567 dec=0 exp=0
+PKT 69 idx=69 c=0 len=2181 us=339645 sha=4377 dec=0 exp=0
+PKT 70 idx=70 c=1 len=2213 us=255779 sha=3297 dec=0 exp=0
+PKT 71 idx=71 c=0 len=2181 us=283731 sha=3657 dec=0 exp=0
+PKT 72 idx=72 c=3 len=2277 us=276749 sha=3567 dec=0 exp=0
+PKT 73 idx=73 c=0 len=2181 us=283730 sha=3657 dec=0 exp=0
+PKT 74 idx=74 c=1 len=2213 us=297714 sha=3837 dec=0 exp=0
+PKT 75 idx=75 c=0 len=2181 us=269753 sha=3477 dec=0 exp=0
+PKT 76 idx=76 c=2 len=2245 us=318683 sha=4107 dec=0 exp=0
+PKT 77 idx=77 c=0 len=2181 us=283732 sha=3657 dec=0 exp=0
+PKT 78 idx=78 c=1 len=2213 us=283735 sha=3657 dec=0 exp=0
+PKT 79 idx=79 c=0 len=2181 us=269754 sha=3477 dec=0 exp=0
+PKT 80 idx=80 c=4 len=2309 us=276749 sha=3567 dec=0 exp=0
+PKT 81 idx=81 c=0 len=2181 us=234809 sha=3027 dec=0 exp=0
+STD 0 idx=1 len=2501 us=297718 sha=3837 dec=0
+STD 1 idx=2 len=2501 us=318700 sha=4107 dec=0
+STD 2 idx=3 len=2501 us=276759 sha=3567 dec=0
+STD 3 idx=4 len=2501 us=283738 sha=3657 dec=0
+STD 4 idx=5 len=2501 us=311700 sha=4017 dec=0
+STD 5 idx=6 len=2501 us=311710 sha=4017 dec=0
+STD 6 idx=7 len=2501 us=297727 sha=3837 dec=0
+STD 7 idx=8 len=2501 us=269758 sha=3477 dec=0
+STD 8 idx=9 len=2501 us=283745 sha=3657 dec=0
+STD 9 idx=10 len=2501 us=290743 sha=3747 dec=0
+STD 10 idx=11 len=2501 us=269773 sha=3477 dec=0
+STD 11 idx=12 len=2501 us=262785 sha=3387 dec=0
+STD 12 idx=13 len=2501 us=297730 sha=3837 dec=0
+STD 13 idx=14 len=2501 us=262786 sha=3387 dec=0
+STD 14 idx=15 len=2501 us=290742 sha=3747 dec=0
+STD 15 idx=16 len=2501 us=262787 sha=3387 dec=0
+STD 16 idx=17 len=2501 us=227838 sha=2937 dec=0
+STD 17 idx=18 len=2501 us=283752 sha=3657 dec=0
+STD 18 idx=19 len=2501 us=318699 sha=4107 dec=0
+STD 19 idx=20 len=2501 us=297730 sha=3837 dec=0
+STD 20 idx=21 len=2501 us=283751 sha=3657 dec=0
+STD 21 idx=22 len=2501 us=297730 sha=3837 dec=0
+STD 22 idx=23 len=2501 us=290742 sha=3747 dec=0
+STD 23 idx=24 len=2501 us=318699 sha=4107 dec=0
+STD 24 idx=25 len=2501 us=290743 sha=3747 dec=0
+STD 25 idx=26 len=2501 us=283753 sha=3657 dec=0
+STD 26 idx=27 len=2501 us=290742 sha=3747 dec=0
+STD 27 idx=28 len=2501 us=276764 sha=3567 dec=0
+STD 28 idx=30 len=2501 us=318698 sha=4107 dec=0
+STD 29 idx=31 len=2501 us=325688 sha=4197 dec=0
+STD 30 idx=33 len=2501 us=290743 sha=3747 dec=0
+STD 31 idx=34 len=2501 us=255796 sha=3297 dec=0
+STD 32 idx=35 len=2501 us=290742 sha=3747 dec=0
+STD 33 idx=36 len=2501 us=297731 sha=3837 dec=0
+STD 34 idx=37 len=2501 us=290743 sha=3747 dec=0
+STD 35 idx=38 len=2501 us=269776 sha=3477 dec=0
+STD 36 idx=39 len=2501 us=269776 sha=3477 dec=0
+STD 37 idx=40 len=2501 us=290742 sha=3747 dec=0
+STD 38 idx=41 len=2501 us=297732 sha=3837 dec=0
+STD 39 idx=42 len=2501 us=283753 sha=3657 dec=0
+STD 40 idx=43 len=2501 us=311710 sha=4017 dec=0
+STD 41 idx=44 len=2501 us=311709 sha=4017 dec=0
+STD 42 idx=45 len=2501 us=318699 sha=4107 dec=0
+STD 43 idx=46 len=2501 us=325688 sha=4197 dec=0
+STD 44 idx=47 len=2501 us=297731 sha=3837 dec=0
+STD 45 idx=48 len=2501 us=262787 sha=3387 dec=0
+STD 46 idx=49 len=2501 us=311708 sha=4017 dec=0
+STD 47 idx=50 len=2501 us=325688 sha=4197 dec=0
+STD 48 idx=51 len=2501 us=283753 sha=3657 dec=0
+STD 49 idx=52 len=2501 us=297731 sha=3837 dec=0
+STD 50 idx=53 len=2501 us=297732 sha=3837 dec=0
+STD 51 idx=54 len=2501 us=290742 sha=3747 dec=0
+STD 52 idx=55 len=2501 us=283753 sha=3657 dec=0
+STD 53 idx=56 len=2501 us=290743 sha=3747 dec=0
+STD 54 idx=57 len=2501 us=248807 sha=3207 dec=0
+STD 55 idx=58 len=2501 us=269774 sha=3477 dec=0
+STD 56 idx=59 len=2501 us=318699 sha=4107 dec=0
+STD 57 idx=60 len=2501 us=283754 sha=3657 dec=0
+STD 58 idx=61 len=2501 us=325688 sha=4197 dec=0
+STD 59 idx=62 len=2501 us=269774 sha=3477 dec=0
+STD 60 idx=63 len=2501 us=283753 sha=3657 dec=0
+STD 61 idx=64 len=2501 us=318699 sha=4107 dec=0
+STD 62 idx=65 len=2501 us=290742 sha=3747 dec=0
+STD 63 idx=66 len=2501 us=297732 sha=3837 dec=0
+STD 64 idx=67 len=2501 us=311711 sha=4017 dec=0
+STD 65 idx=68 len=2501 us=276764 sha=3567 dec=0
+STD 66 idx=69 len=2501 us=339667 sha=4377 dec=0
+STD 67 idx=70 len=2501 us=255795 sha=3297 dec=0
+STD 68 idx=71 len=2501 us=283752 sha=3657 dec=0
+STD 69 idx=72 len=2501 us=276765 sha=3567 dec=0
+STD 70 idx=73 len=2501 us=283752 sha=3657 dec=0
+STD 71 idx=74 len=2501 us=297731 sha=3837 dec=0
+STD 72 idx=75 len=2501 us=269776 sha=3477 dec=0
+STD 73 idx=76 len=2501 us=318700 sha=4107 dec=0
+STD 74 idx=77 len=2501 us=283753 sha=3657 dec=0
+STD 75 idx=78 len=2501 us=283751 sha=3657 dec=0
+STD 76 idx=79 len=2501 us=269775 sha=3477 dec=0
+STD 77 idx=80 len=2501 us=276764 sha=3567 dec=0
+STD 78 idx=81 len=2501 us=234831 sha=3027 dec=0
+DHBS end run=0 board=dwm1001 set=XMSS 10 pairs=79 std_mean_us=290033 delta_mean_us=290016 std_mean_sha=3737 delta_mean_sha=3737 mismatches=0 stack_free=4120 stack_size=6144

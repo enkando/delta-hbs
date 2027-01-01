@@ -1,0 +1,8 @@
+{'scheme': 'XMSS 10', 'compact': 672, 'pool_max': 6048, 'std': 2500, 'verified': 919}
+{'scheme': 'XMSSMT 20/2', 'compact': 1344, 'pool_max': 11104, 'std': 4963, 'verified': 9071}
+{'scheme': 'XMSSMT 40/4', 'compact': 2688, 'pool_max': 16736, 'std': 9893, 'verified': 9071}
+{'scheme': 'XMSSMT 60/12', 'compact': 4224, 'pool_max': 44448, 'std': 27688, 'verified': 8846}
+{'scheme': 'LMS H10', 'compact': 672, 'pool_max': 5792, 'std': 1452, 'verified': 932}
+{'scheme': 'HSS 2xH10', 'compact': 1344, 'pool_max': 9176, 'std': 2964, 'verified': 8921}
+{'scheme': 'HSS 4xH15 n24', 'compact': 2976, 'pool_max': 9084, 'std': 4228, 'verified': 8977}
+real HSS 2xH10 pool (audit): {'verified': 2592, 'acc_late': 5, 'forgeries': 0, 'audit_fail': 0, 'poison_acc': 0}

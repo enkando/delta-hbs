@@ -1,0 +1,53 @@
+DHBS begin run=0 board=nucleo-wl55jc set=XMSSMT 20/2 init=0 state=1344 rx_struct=1392 nstream=26 nstd=25
+PKT 0 idx=0 c=20 len=4964 us=762520 sha=7401 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2180 us=367649 sha=3567 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2212 us=386078 sha=3747 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2180 us=413923 sha=4017 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2244 us=395466 sha=3837 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2180 us=386100 sha=3747 dec=0 exp=0
+PKT 6 idx=6 c=1 len=2212 us=386161 sha=3747 dec=0 exp=0
+PKT 7 idx=7 c=0 len=2180 us=395358 sha=3837 dec=0 exp=0
+PKT 8 idx=8 c=3 len=2276 us=413905 sha=4017 dec=0 exp=0
+PKT 9 idx=9 c=0 len=2180 us=376944 sha=3657 dec=0 exp=0
+PKT 10 idx=10 c=1 len=2212 us=395340 sha=3837 dec=0 exp=0
+PKT 11 idx=11 c=0 len=2180 us=358376 sha=3477 dec=0 exp=0
+PKT 12 idx=12 c=2 len=2244 us=358268 sha=3477 dec=0 exp=0
+PKT 13 idx=13 c=0 len=2180 us=376812 sha=3657 dec=0 exp=0
+PKT 14 idx=14 c=1 len=2212 us=386154 sha=3747 dec=0 exp=0
+PKT 15 idx=15 c=0 len=2180 us=386107 sha=3747 dec=0 exp=0
+PKT 16 idx=16 c=4 len=2308 us=395456 sha=3837 dec=0 exp=0
+PKT 17 idx=17 c=0 len=2180 us=358264 sha=3477 dec=0 exp=0
+PKT 18 idx=18 c=1 len=2212 us=376796 sha=3657 dec=0 exp=0
+PKT 19 idx=19 c=0 len=2180 us=386227 sha=3747 dec=0 exp=0
+PKT 20 idx=20 c=2 len=2244 us=376802 sha=3657 dec=0 exp=0
+PKT 21 idx=21 c=0 len=2180 us=395373 sha=3837 dec=0 exp=0
+PKT 22 idx=22 c=1 len=2212 us=349092 sha=3387 dec=0 exp=0
+PKT 23 idx=23 c=0 len=2180 us=395369 sha=3837 dec=0 exp=0
+PKT 24 idx=24 c=3 len=2276 us=367627 sha=3567 dec=0 exp=0
+PKT 25 idx=25 c=0 len=2180 us=386107 sha=3747 dec=0 exp=0
+STD 0 idx=1 len=4964 us=734886 sha=7131 dec=0
+STD 1 idx=2 len=4964 us=753245 sha=7311 dec=0
+STD 2 idx=3 len=4964 us=781329 sha=7581 dec=0
+STD 3 idx=4 len=4964 us=762667 sha=7401 dec=0
+STD 4 idx=5 len=4964 us=753445 sha=7311 dec=0
+STD 5 idx=6 len=4964 us=753339 sha=7311 dec=0
+STD 6 idx=7 len=4964 us=762623 sha=7401 dec=0
+STD 7 idx=8 len=4964 us=781213 sha=7581 dec=0
+STD 8 idx=9 len=4964 us=744175 sha=7221 dec=0
+STD 9 idx=10 len=4964 us=762651 sha=7401 dec=0
+STD 10 idx=11 len=4964 us=725505 sha=7041 dec=0
+STD 11 idx=12 len=4964 us=725606 sha=7041 dec=0
+STD 12 idx=13 len=4964 us=744184 sha=7221 dec=0
+STD 13 idx=14 len=4964 us=753385 sha=7311 dec=0
+STD 14 idx=15 len=4964 us=753342 sha=7311 dec=0
+STD 15 idx=16 len=4964 us=762695 sha=7401 dec=0
+STD 16 idx=17 len=4964 us=725674 sha=7041 dec=0
+STD 17 idx=18 len=4964 us=744064 sha=7221 dec=0
+STD 18 idx=19 len=4964 us=753348 sha=7311 dec=0
+STD 19 idx=20 len=4964 us=744176 sha=7221 dec=0
+STD 20 idx=21 len=4964 us=762793 sha=7401 dec=0
+STD 21 idx=22 len=4964 us=716241 sha=6951 dec=0
+STD 22 idx=23 len=4964 us=762622 sha=7401 dec=0
+STD 23 idx=24 len=4964 us=734887 sha=7131 dec=0
+STD 24 idx=25 len=4964 us=753460 sha=7311 dec=0
+DHBS end run=0 board=nucleo-wl55jc set=XMSSMT 20/2 pairs=25 std_mean_us=750062 delta_mean_us=382790 std_mean_sha=7278 delta_mean_sha=3714 mismatches=0 stack_free=4064 stack_size=6144

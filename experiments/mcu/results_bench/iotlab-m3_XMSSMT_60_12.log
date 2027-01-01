@@ -1,0 +1,48 @@
+PKT 1 idx=1 c=0 len=2185 us=387589 sha=4062 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2217 us=335982 sha=3522 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2185 us=353225 sha=3702 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2249 us=353204 sha=3702 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2185 us=327449 sha=3432 dec=0 exp=0
+PKT 6 idx=6 c=1 len=2217 us=378937 sha=3972 dec=0 exp=0
+PKT 7 idx=7 c=0 len=2185 us=421955 sha=4422 dec=0 exp=0
+PKT 8 idx=8 c=3 len=2281 us=336020 sha=3522 dec=0 exp=0
+PKT 9 idx=9 c=0 len=2185 us=327449 sha=3432 dec=0 exp=0
+PKT 10 idx=10 c=1 len=2217 us=361757 sha=3792 dec=0 exp=0
+PKT 11 idx=11 c=0 len=2185 us=335981 sha=3522 dec=0 exp=0
+STD 0 idx=1 len=27689 us=4364484 sha=45741 dec=0
+STD 1 idx=2 len=27689 us=4312652 sha=45201 dec=0
+STD 2 idx=3 len=27689 us=4330118 sha=45381 dec=0
+STD 3 idx=4 len=27689 us=4329386 sha=45381 dec=0
+STD 4 idx=5 len=27689 us=4304344 sha=45111 dec=0
+STD 5 idx=6 len=27689 us=4355607 sha=45651 dec=0
+STD 6 idx=7 len=27689 us=4398854 sha=46101 dec=0
+STD 7 idx=8 len=27689 us=4312201 sha=45201 dec=0
+STD 8 idx=9 len=27689 us=4304350 sha=45111 dec=0
+STD 9 idx=10 len=27689 us=4338420 sha=45471 dec=0
+STD 10 idx=11 len=27689 us=4312651 sha=45201 dec=0
+DHBS end run=0 board=iotlab-m3 set=XMSSMT 60/12 pairs=11 std_mean_us=4333006 delta_mean_us=356322 std_mean_sha=45413 delta_mean_sha=3734 mismatches=0 stack_free=3904 stack_size=6144
+DHBS begin run=1 board=iotlab-m3 set=XMSSMT 60/12 init=0 state=4224 rx_struct=4432 nstream=12 nstd=11
+PKT 0 idx=0 c=60 len=27689 us=4329836 sha=45381 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2185 us=387583 sha=4062 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2217 us=335988 sha=3522 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2185 us=353219 sha=3702 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2249 us=353198 sha=3702 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2185 us=327449 sha=3432 dec=0 exp=0
+PKT 6 idx=6 c=1 len=2217 us=378943 sha=3972 dec=0 exp=0
+PKT 7 idx=7 c=0 len=2185 us=421955 sha=4422 dec=0 exp=0
+PKT 8 idx=8 c=3 len=2281 us=336020 sha=3522 dec=0 exp=0
+PKT 9 idx=9 c=0 len=2185 us=327449 sha=3432 dec=0 exp=0
+PKT 10 idx=10 c=1 len=2217 us=361757 sha=3792 dec=0 exp=0
+PKT 11 idx=11 c=0 len=2185 us=335987 sha=3522 dec=0 exp=0
+STD 0 idx=1 len=27689 us=4364484 sha=45741 dec=0
+STD 1 idx=2 len=27689 us=4312645 sha=45201 dec=0
+STD 2 idx=3 len=27689 us=4330124 sha=45381 dec=0
+STD 3 idx=4 len=27689 us=4329386 sha=45381 dec=0
+STD 4 idx=5 len=27689 us=4304345 sha=45111 dec=0
+STD 5 idx=6 len=27689 us=4355606 sha=45651 dec=0
+STD 6 idx=7 len=27689 us=4398849 sha=46101 dec=0
+STD 7 idx=8 len=27689 us=4312207 sha=45201 dec=0
+STD 8 idx=9 len=27689 us=4304344 sha=45111 dec=0
+STD 9 idx=10 len=27689 us=4338426 sha=45471 dec=0
+STD 10 idx=11 len=27689 us=4312645 sha=45201 dec=0
+DHBS end run=1 board=iotlab-m3 set=XMSSMT 60/12 pairs=11 std_mean_us=4333005 delta_mean_us=356322 std_mean_sha=45413 delta_mean_sha=3734 mismatches=0 stack_free=3904 stack_size=6144

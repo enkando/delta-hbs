@@ -1,0 +1,31 @@
+DHBS begin run=0 board=nucleo-wl55jc set=XMSSMT 40/4 init=0 state=2688 rx_struct=2768 nstream=15 nstd=14
+PKT 0 idx=0 c=40 len=9894 us=1502488 sha=14619 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2182 us=412786 sha=4017 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2214 us=422154 sha=4107 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2182 us=385028 sha=3747 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2246 us=366646 sha=3567 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2182 us=385044 sha=3747 dec=0 exp=0
+PKT 6 idx=6 c=1 len=2214 us=385028 sha=3747 dec=0 exp=0
+PKT 7 idx=7 c=0 len=2182 us=357433 sha=3477 dec=0 exp=0
+PKT 8 idx=8 c=3 len=2278 us=375792 sha=3657 dec=0 exp=0
+PKT 9 idx=9 c=0 len=2182 us=375873 sha=3657 dec=0 exp=0
+PKT 10 idx=10 c=1 len=2214 us=357274 sha=3477 dec=0 exp=0
+PKT 11 idx=11 c=0 len=2182 us=366551 sha=3567 dec=0 exp=0
+PKT 12 idx=12 c=2 len=2246 us=366640 sha=3567 dec=0 exp=0
+PKT 13 idx=13 c=0 len=2182 us=385031 sha=3747 dec=0 exp=0
+PKT 14 idx=14 c=1 len=2214 us=357294 sha=3477 dec=0 exp=0
+STD 0 idx=1 len=9894 us=1520819 sha=14799 dec=0
+STD 1 idx=2 len=9894 us=1530085 sha=14889 dec=0
+STD 2 idx=3 len=9894 us=1493197 sha=14529 dec=0
+STD 3 idx=4 len=9894 us=1474605 sha=14349 dec=0
+STD 4 idx=5 len=9894 us=1493101 sha=14529 dec=0
+STD 5 idx=6 len=9894 us=1493038 sha=14529 dec=0
+STD 6 idx=7 len=9894 us=1465468 sha=14259 dec=0
+STD 7 idx=8 len=9894 us=1483844 sha=14439 dec=0
+STD 8 idx=9 len=9894 us=1483973 sha=14439 dec=0
+STD 9 idx=10 len=9894 us=1465288 sha=14259 dec=0
+STD 10 idx=11 len=9894 us=1474767 sha=14349 dec=0
+STD 11 idx=12 len=9894 us=1474594 sha=14349 dec=0
+STD 12 idx=13 len=9894 us=1493211 sha=14529 dec=0
+STD 13 idx=14 len=9894 us=1465285 sha=14259 dec=0
+DHBS end run=0 board=nucleo-wl55jc set=XMSSMT 40/4 pairs=14 std_mean_us=1486519 delta_mean_us=378469 std_mean_sha=14464 delta_mean_sha=3682 mismatches=0 stack_free=4032 stack_size=6144

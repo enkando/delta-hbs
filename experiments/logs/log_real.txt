@@ -1,0 +1,72 @@
+LMS H10: done in 33s
+HSS 2xH10: done in 84s
+XMSS 10: done in 107s
+HSS 4xH5: done in 122s
+XMSSMT 20/2: done in 235s
+XMSSMT 60/12: done in 273s
+XMSSMT 40/4: done in 313s
+XMSS 10       ACK/4    compact  fmt_bad=0 pairs=599 bad=0 honest=962 ver=962 late=0 rej_hon=0 tam=18 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2272 std=2500 ots/ver=1.02
+XMSS 10       ACK/4    pool     fmt_bad=0 pairs=599 bad=0 honest=957 ver=957 late=0 rej_hon=0 tam=11 harmless=0 forg=0 poison=11/0 audit_fail=0 B/pkt=2271 std=2500 ots/ver=1.02
+XMSS 10       ruler 2  compact  fmt_bad=0 pairs=599 bad=0 honest=892 ver=873 late=0 rej_hon=0 tam=12 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2275 std=2500 ots/ver=1.01
+XMSS 10       ruler 2  pool     fmt_bad=0 pairs=599 bad=0 honest=901 ver=889 late=3 rej_hon=0 tam=11 harmless=0 forg=0 poison=25/0 audit_fail=0 B/pkt=2275 std=2500 ots/ver=1.07
+XMSSMT 20/2   ACK/4    compact  fmt_bad=0 pairs=599 bad=0 honest=1973 ver=1973 late=0 rej_hon=0 tam=35 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2280 std=4963 ots/ver=1.02
+XMSSMT 20/2   ACK/4    pool     fmt_bad=0 pairs=599 bad=0 honest=1961 ver=1962 late=0 rej_hon=0 tam=36 harmless=1 forg=0 poison=29/0 audit_fail=0 B/pkt=2279 std=4963 ots/ver=1.03
+XMSSMT 20/2   ruler 2  compact  fmt_bad=0 pairs=599 bad=0 honest=1876 ver=1828 late=0 rej_hon=0 tam=30 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2295 std=4963 ots/ver=1.02
+XMSSMT 20/2   ruler 2  pool     fmt_bad=0 pairs=599 bad=0 honest=1843 ver=1819 late=3 rej_hon=0 tam=33 harmless=1 forg=0 poison=40/0 audit_fail=0 B/pkt=2295 std=4963 ots/ver=1.13
+XMSSMT 40/4   ACK/4    compact  fmt_bad=0 pairs=599 bad=0 honest=1974 ver=1974 late=0 rej_hon=0 tam=35 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2282 std=9893 ots/ver=1.02
+XMSSMT 40/4   ACK/4    pool     fmt_bad=0 pairs=599 bad=0 honest=1961 ver=1962 late=0 rej_hon=0 tam=36 harmless=1 forg=0 poison=29/0 audit_fail=0 B/pkt=2283 std=9893 ots/ver=1.04
+XMSSMT 40/4   ruler 2  compact  fmt_bad=0 pairs=599 bad=0 honest=1876 ver=1828 late=0 rej_hon=0 tam=30 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2299 std=9893 ots/ver=1.03
+XMSSMT 40/4   ruler 2  pool     fmt_bad=0 pairs=599 bad=0 honest=1843 ver=1819 late=3 rej_hon=0 tam=33 harmless=1 forg=0 poison=40/0 audit_fail=0 B/pkt=2299 std=9893 ots/ver=1.13
+XMSSMT 60/12  ACK/4    compact  fmt_bad=0 pairs=599 bad=0 honest=1033 ver=1033 late=0 rej_hon=0 tam=18 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2554 std=27688 ots/ver=1.15
+XMSSMT 60/12  ACK/4    pool     fmt_bad=0 pairs=599 bad=0 honest=1022 ver=1023 late=0 rej_hon=0 tam=16 harmless=1 forg=0 poison=13/0 audit_fail=0 B/pkt=2586 std=27688 ots/ver=1.07
+XMSSMT 60/12  ruler 2  compact  fmt_bad=0 pairs=599 bad=0 honest=957 ver=936 late=0 rej_hon=0 tam=14 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2714 std=27688 ots/ver=1.22
+XMSSMT 60/12  ruler 2  pool     fmt_bad=0 pairs=599 bad=0 honest=965 ver=954 late=3 rej_hon=0 tam=14 harmless=2 forg=0 poison=26/0 audit_fail=0 B/pkt=2714 std=27688 ots/ver=1.13
+LMS H10       ACK/4    compact  fmt_bad=0 pairs=598 bad=0 honest=965 ver=965 late=0 rej_hon=0 tam=17 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=1225 std=1452 ots/ver=1.02
+LMS H10       ACK/4    pool     fmt_bad=0 pairs=598 bad=0 honest=957 ver=957 late=0 rej_hon=0 tam=11 harmless=0 forg=0 poison=11/0 audit_fail=0 B/pkt=1225 std=1452 ots/ver=1.02
+LMS H10       ruler 2  compact  fmt_bad=0 pairs=598 bad=0 honest=872 ver=844 late=0 rej_hon=0 tam=16 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=1229 std=1452 ots/ver=1.02
+LMS H10       ruler 2  pool     fmt_bad=0 pairs=598 bad=0 honest=901 ver=889 late=3 rej_hon=0 tam=11 harmless=0 forg=0 poison=25/0 audit_fail=0 B/pkt=1229 std=1452 ots/ver=1.07
+HSS 2xH10     ACK/4    compact  fmt_bad=0 pairs=600 bad=0 honest=2811 ver=2811 late=0 rej_hon=0 tam=55 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=1229 std=2964 ots/ver=1.02
+HSS 2xH10     ACK/4    pool     fmt_bad=0 pairs=600 bad=0 honest=2800 ver=2801 late=0 rej_hon=0 tam=52 harmless=1 forg=0 poison=49/0 audit_fail=0 B/pkt=1230 std=2964 ots/ver=1.04
+HSS 2xH10     ruler 2  compact  fmt_bad=0 pairs=600 bad=0 honest=2674 ver=2598 late=0 rej_hon=0 tam=45 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=1240 std=2964 ots/ver=1.02
+HSS 2xH10     ruler 2  pool     fmt_bad=0 pairs=600 bad=0 honest=2618 ver=2592 late=5 rej_hon=0 tam=56 harmless=1 forg=0 poison=59/0 audit_fail=0 B/pkt=1240 std=2964 ots/ver=1.16
+HSS 4xH5      ACK/4    compact  fmt_bad=0 pairs=600 bad=0 honest=2806 ver=2806 late=0 rej_hon=0 tam=56 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=1367 std=5340 ots/ver=1.14
+HSS 4xH5      ACK/4    pool     fmt_bad=0 pairs=600 bad=0 honest=2802 ver=2805 late=0 rej_hon=0 tam=48 harmless=3 forg=0 poison=49/0 audit_fail=0 B/pkt=1366 std=5340 ots/ver=1.07
+HSS 4xH5      ruler 2  compact  fmt_bad=0 pairs=600 bad=0 honest=2674 ver=2598 late=0 rej_hon=0 tam=45 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=1462 std=5340 ots/ver=1.22
+HSS 4xH5      ruler 2  pool     fmt_bad=0 pairs=600 bad=0 honest=2621 ver=2590 late=3 rej_hon=0 tam=51 harmless=5 forg=0 poison=55/0 audit_fail=0 B/pkt=1462 std=5340 ots/ver=1.21
+cross XMSS 10 delta pool identical
+cross XMSS 10 ruler 2 compact identical
+cross XMSS 10 ACK/4 compact identical
+cross XMSS 10 adaptive pool identical
+cross XMSSMT 20/2 delta pool identical
+cross XMSSMT 20/2 ruler 2 compact identical
+cross XMSSMT 20/2 ACK/4 compact identical
+cross XMSSMT 20/2 adaptive pool identical
+cross XMSSMT 40/4 delta pool identical
+cross XMSSMT 40/4 ruler 2 compact identical
+cross XMSSMT 40/4 ACK/4 compact identical
+cross XMSSMT 40/4 adaptive pool identical
+cross XMSSMT 60/12 delta pool identical
+cross XMSSMT 60/12 ruler 2 compact identical
+cross XMSSMT 60/12 ACK/4 compact identical
+cross XMSSMT 60/12 adaptive pool identical
+cross LMS H10 delta pool identical
+cross LMS H10 ruler 2 compact identical
+cross LMS H10 ACK/4 compact identical
+cross LMS H10 adaptive pool identical
+cross HSS 2xH10 delta pool DIFFERENT
+cross HSS 2xH10 ruler 2 compact identical
+cross HSS 2xH10 ACK/4 compact identical
+cross HSS 2xH10 adaptive pool DIFFERENT
+cross HSS 4xH5 delta pool DIFFERENT
+cross HSS 4xH5 ruler 2 compact identical
+cross HSS 4xH5 ACK/4 compact identical
+cross HSS 4xH5 adaptive pool DIFFERENT
+HSS 2xH10 delta pool True 2885 2950
+HSS 2xH10 ruler 2 compact True 2711 2711
+HSS 2xH10 ACK/4 compact True 2865 2865
+HSS 2xH10 adaptive pool True 2709 2749
+HSS 4xH5 delta pool True 2529 3059
+HSS 4xH5 ruler 2 compact True 3218 3218
+HSS 4xH5 ACK/4 compact True 3204 3204
+HSS 4xH5 adaptive pool True 2774 3203
+28 of 28 identical decisions

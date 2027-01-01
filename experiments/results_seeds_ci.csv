@@ -1,0 +1,127 @@
+scheme,strategy,receiver,n_seeds,verified_mean,verified_ci95,cost_mean,cost_ci95
+HSS 2xH10,ACK/1,compact,5,96.83,0.22,42.94,0.11
+HSS 2xH10,ACK/1,pool,5,100.00,0.00,41.57,0.08
+HSS 2xH10,ACK/4,compact,5,97.51,0.25,42.98,0.15
+HSS 2xH10,ACK/4,pool,5,100.00,0.00,41.88,0.07
+HSS 2xH10,NACK,compact,5,90.33,0.43,43.90,0.22
+HSS 2xH10,NACK,pool,5,97.61,0.38,40.56,0.16
+HSS 2xH10,adaptive,compact,5,96.60,0.30,43.09,0.11
+HSS 2xH10,adaptive,pool,5,99.47,0.16,41.99,0.29
+HSS 2xH10,delta,compact,5,54.72,18.28,76.83,27.95
+HSS 2xH10,delta,pool,5,59.82,19.59,70.18,25.45
+HSS 2xH10,key 16,compact,5,81.78,1.59,52.50,1.02
+HSS 2xH10,key 16,pool,5,89.16,1.09,48.14,0.59
+HSS 2xH10,ruler 2,compact,5,96.11,0.40,43.66,0.18
+HSS 2xH10,ruler 2,pool,5,98.48,0.46,42.61,0.20
+HSS 2xH10,ruler 4,compact,5,98.17,0.19,44.16,0.08
+HSS 2xH10,ruler 4,pool,5,99.85,0.06,43.42,0.02
+HSS 2xH10,window 4,compact,5,74.31,15.83,57.51,12.49
+HSS 2xH10,window 4,pool,5,75.71,16.18,56.46,12.32
+HSS 4xH15 n24,ACK/1,compact,5,96.83,0.22,18.19,0.04
+HSS 4xH15 n24,ACK/1,pool,5,100.00,0.00,17.61,0.01
+HSS 4xH15 n24,ACK/4,compact,5,97.51,0.25,18.11,0.06
+HSS 4xH15 n24,ACK/4,pool,5,100.00,0.00,17.66,0.03
+HSS 4xH15 n24,NACK,compact,5,90.33,0.43,18.28,0.09
+HSS 4xH15 n24,NACK,pool,5,97.61,0.38,16.88,0.07
+HSS 4xH15 n24,adaptive,compact,5,95.81,0.29,18.09,0.05
+HSS 4xH15 n24,adaptive,pool,5,99.22,0.26,17.52,0.10
+HSS 4xH15 n24,delta,compact,5,54.72,18.28,31.94,11.62
+HSS 4xH15 n24,delta,pool,5,59.82,19.59,29.17,10.58
+HSS 4xH15 n24,key 16,compact,5,81.78,1.59,26.27,0.51
+HSS 4xH15 n24,key 16,pool,5,89.16,1.09,24.10,0.29
+HSS 4xH15 n24,ruler 2,compact,5,96.11,0.40,18.24,0.08
+HSS 4xH15 n24,ruler 2,pool,5,98.48,0.46,17.80,0.08
+HSS 4xH15 n24,ruler 4,compact,5,98.17,0.19,18.43,0.04
+HSS 4xH15 n24,ruler 4,pool,5,99.85,0.06,18.12,0.01
+HSS 4xH15 n24,window 4,compact,5,74.31,15.83,24.17,5.25
+HSS 4xH15 n24,window 4,pool,5,75.71,16.18,23.73,5.18
+LMS H10,ACK/1,compact,5,97.07,0.25,87.11,0.24
+LMS H10,ACK/1,pool,5,100.00,0.00,84.54,0.04
+LMS H10,ACK/4,compact,5,97.66,0.17,87.11,0.20
+LMS H10,ACK/4,pool,5,100.00,0.00,85.01,0.12
+LMS H10,NACK,compact,5,90.24,0.12,89.50,0.13
+LMS H10,NACK,pool,5,97.78,0.17,82.47,0.15
+LMS H10,adaptive,compact,5,96.45,0.34,87.77,0.13
+LMS H10,adaptive,pool,5,99.29,0.21,85.30,0.30
+LMS H10,delta,compact,5,68.00,4.47,118.47,8.00
+LMS H10,delta,pool,5,74.20,5.36,108.62,8.00
+LMS H10,key 16,compact,5,83.19,0.68,97.45,0.79
+LMS H10,key 16,pool,5,90.53,0.64,89.55,0.63
+LMS H10,ruler 2,compact,5,96.40,0.24,87.80,0.22
+LMS H10,ruler 2,pool,5,98.86,0.15,85.61,0.13
+LMS H10,ruler 4,compact,5,98.15,0.13,88.36,0.12
+LMS H10,ruler 4,pool,5,99.89,0.05,86.82,0.05
+LMS H10,window 4,compact,5,87.20,2.97,97.21,3.23
+LMS H10,window 4,pool,5,88.91,3.13,95.34,3.26
+XMSS 10,ACK/1,compact,5,97.07,0.25,93.70,0.25
+XMSS 10,ACK/1,pool,5,100.00,0.00,90.94,0.02
+XMSS 10,ACK/4,compact,5,97.66,0.17,93.44,0.19
+XMSS 10,ACK/4,pool,5,100.00,0.00,91.21,0.07
+XMSS 10,NACK,compact,5,90.24,0.12,98.35,0.13
+XMSS 10,NACK,pool,5,97.78,0.17,90.69,0.16
+XMSS 10,adaptive,compact,5,97.47,0.29,94.24,0.19
+XMSS 10,adaptive,pool,5,99.68,0.09,92.28,0.20
+XMSS 10,delta,compact,5,68.00,4.47,130.48,8.81
+XMSS 10,delta,pool,5,74.20,5.36,119.63,8.81
+XMSS 10,key 16,compact,5,83.19,0.68,106.89,0.87
+XMSS 10,key 16,pool,5,90.53,0.64,98.23,0.70
+XMSS 10,ruler 2,compact,5,96.40,0.24,94.40,0.23
+XMSS 10,ruler 2,pool,5,98.86,0.15,92.05,0.14
+XMSS 10,ruler 4,compact,5,98.15,0.13,93.95,0.13
+XMSS 10,ruler 4,pool,5,99.89,0.05,92.31,0.05
+XMSS 10,window 4,compact,5,87.20,2.97,104.47,3.47
+XMSS 10,window 4,pool,5,88.91,3.13,102.46,3.51
+XMSSMT 20/2,ACK/1,compact,5,96.83,0.22,47.42,0.12
+XMSSMT 20/2,ACK/1,pool,5,100.00,0.00,45.91,0.07
+XMSSMT 20/2,ACK/4,compact,5,97.51,0.25,47.33,0.15
+XMSSMT 20/2,ACK/4,pool,5,100.00,0.00,46.12,0.05
+XMSSMT 20/2,NACK,compact,5,90.33,0.43,49.53,0.24
+XMSSMT 20/2,NACK,pool,5,97.61,0.38,45.79,0.18
+XMSSMT 20/2,adaptive,compact,5,97.26,0.31,47.66,0.13
+XMSSMT 20/2,adaptive,pool,5,99.63,0.06,46.66,0.16
+XMSSMT 20/2,delta,compact,5,54.72,18.28,86.89,31.61
+XMSSMT 20/2,delta,pool,5,59.82,19.59,79.37,28.78
+XMSSMT 20/2,key 16,compact,5,81.78,1.59,58.55,1.14
+XMSSMT 20/2,key 16,pool,5,89.16,1.09,53.70,0.66
+XMSSMT 20/2,ruler 2,compact,5,96.11,0.40,48.16,0.20
+XMSSMT 20/2,ruler 2,pool,5,98.48,0.46,47.00,0.22
+XMSSMT 20/2,ruler 4,compact,5,98.17,0.19,48.16,0.09
+XMSSMT 20/2,ruler 4,pool,5,99.85,0.06,47.35,0.03
+XMSSMT 20/2,window 4,compact,5,74.31,15.83,63.45,13.78
+XMSSMT 20/2,window 4,pool,5,75.71,16.18,62.29,13.59
+XMSSMT 40/4,ACK/1,compact,5,96.83,0.22,23.82,0.06
+XMSSMT 40/4,ACK/1,pool,5,100.00,0.00,23.06,0.04
+XMSSMT 40/4,ACK/4,compact,5,97.51,0.25,23.77,0.08
+XMSSMT 40/4,ACK/4,pool,5,100.00,0.00,23.16,0.02
+XMSSMT 40/4,NACK,compact,5,90.33,0.43,24.88,0.12
+XMSSMT 40/4,NACK,pool,5,97.61,0.38,23.00,0.09
+XMSSMT 40/4,adaptive,compact,5,97.26,0.31,23.93,0.06
+XMSSMT 40/4,adaptive,pool,5,99.63,0.06,23.44,0.08
+XMSSMT 40/4,delta,compact,5,54.72,18.28,43.64,15.88
+XMSSMT 40/4,delta,pool,5,59.82,19.59,39.86,14.45
+XMSSMT 40/4,key 16,compact,5,81.78,1.59,33.20,0.65
+XMSSMT 40/4,key 16,pool,5,89.16,1.09,30.45,0.37
+XMSSMT 40/4,ruler 2,compact,5,96.11,0.40,24.19,0.10
+XMSSMT 40/4,ruler 2,pool,5,98.48,0.46,23.61,0.11
+XMSSMT 40/4,ruler 4,compact,5,98.17,0.19,24.19,0.05
+XMSSMT 40/4,ruler 4,pool,5,99.85,0.06,23.78,0.01
+XMSSMT 40/4,window 4,compact,5,74.31,15.83,31.86,6.92
+XMSSMT 40/4,window 4,pool,5,75.71,16.18,31.28,6.83
+XMSSMT 60/12,ACK/1,compact,5,96.83,0.22,9.19,0.03
+XMSSMT 60/12,ACK/1,pool,5,100.00,0.00,8.90,0.05
+XMSSMT 60/12,ACK/4,compact,5,97.51,0.25,9.66,0.06
+XMSSMT 60/12,ACK/4,pool,5,100.00,0.00,9.44,0.07
+XMSSMT 60/12,NACK,compact,5,90.33,0.43,9.24,0.04
+XMSSMT 60/12,NACK,pool,5,97.61,0.38,8.53,0.04
+XMSSMT 60/12,adaptive,compact,5,94.79,0.48,9.18,0.07
+XMSSMT 60/12,adaptive,pool,5,98.66,0.23,8.81,0.01
+XMSSMT 60/12,delta,compact,5,54.72,18.28,16.10,5.86
+XMSSMT 60/12,delta,pool,5,59.82,19.59,14.70,5.33
+XMSSMT 60/12,key 16,compact,5,81.78,1.59,16.79,0.33
+XMSSMT 60/12,key 16,pool,5,89.16,1.09,15.40,0.19
+XMSSMT 60/12,ruler 2,compact,5,96.11,0.40,10.17,0.04
+XMSSMT 60/12,ruler 2,pool,5,98.48,0.46,9.92,0.05
+XMSSMT 60/12,ruler 4,compact,5,98.17,0.19,11.12,0.02
+XMSSMT 60/12,ruler 4,pool,5,99.85,0.06,10.93,0.01
+XMSSMT 60/12,window 4,compact,5,74.31,15.83,12.74,2.77
+XMSSMT 60/12,window 4,pool,5,75.71,16.18,12.51,2.73

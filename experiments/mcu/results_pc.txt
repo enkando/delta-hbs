@@ -1,0 +1,14 @@
+HSS 2xH10: 311 packets, accept 298, reject 11, missing 2
+HSS/LMS                  std ref fails 0/4 | 311 packets: accept 298 reject 11 missing 2 | mismatches 0 | state 1376 B, max pkt 2964 B, OTS 310
+HSS 4xH5: 311 packets, accept 298, reject 11, missing 2
+HSS/LMS                  std ref fails 0/4 | 311 packets: accept 298 reject 11 missing 2 | mismatches 0 | state 1472 B, max pkt 5340 B, OTS 323
+LMS H10: 311 packets, accept 298, reject 11, missing 2
+HSS/LMS                  std ref fails 0/4 | 311 packets: accept 298 reject 11 missing 2 | mismatches 0 | state 688 B, max pkt 1455 B, OTS 309
+XMSSMT 20/2: 311 packets, accept 298, reject 11, missing 2
+XMSSMT-SHA2_20/2_256     std ref fails 0/4 | 311 packets: accept 298 reject 11 missing 2 | mismatches 0 | state 1344 B, max pkt 4964 B, OTS 310
+XMSSMT 40/4: 311 packets, accept 298, reject 11, missing 2
+XMSSMT-SHA2_40/4_256     std ref fails 0/4 | 311 packets: accept 298 reject 11 missing 2 | mismatches 0 | state 2688 B, max pkt 9894 B, OTS 312
+XMSSMT 60/12: 311 packets, accept 298, reject 11, missing 2
+XMSSMT-SHA2_60/12_256    std ref fails 0/4 | 311 packets: accept 298 reject 11 missing 2 | mismatches 0 | state 4224 B, max pkt 27689 B, OTS 331
+XMSS 10: 311 packets, accept 298, reject 11, missing 2
+XMSS-SHA2_10_256         std ref fails 0/4 | 311 packets: accept 298 reject 11 missing 2 | mismatches 0 | state 672 B, max pkt 2501 B, OTS 309

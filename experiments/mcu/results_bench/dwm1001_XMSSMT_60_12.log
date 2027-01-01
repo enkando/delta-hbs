@@ -1,0 +1,26 @@
+main(): This is RIOT! (Version: 2025.10)
+DHBS begin run=0 board=dwm1001 set=XMSSMT 60/12 init=0 state=4224 rx_struct=4432 nstream=12 nstd=11
+PKT 0 idx=0 c=60 len=27689 us=3519811 sha=45381 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2185 us=315070 sha=4062 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2217 us=273148 sha=3522 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2185 us=287125 sha=3702 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2249 us=287136 sha=3702 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2185 us=266173 sha=3432 dec=0 exp=0
+PKT 6 idx=6 c=1 len=2217 us=308079 sha=3972 dec=0 exp=0
+PKT 7 idx=7 c=0 len=2185 us=343011 sha=4422 dec=0 exp=0
+PKT 8 idx=8 c=3 len=2281 us=273164 sha=3522 dec=0 exp=0
+PKT 9 idx=9 c=0 len=2185 us=266175 sha=3432 dec=0 exp=0
+PKT 10 idx=10 c=1 len=2217 us=294110 sha=3792 dec=0 exp=0
+PKT 11 idx=11 c=0 len=2185 us=273150 sha=3522 dec=0 exp=0
+STD 0 idx=1 len=27689 us=3547631 sha=45741 dec=0
+STD 1 idx=2 len=27689 us=3505839 sha=45201 dec=0
+STD 2 idx=3 len=27689 us=3519730 sha=45381 dec=0
+STD 3 idx=4 len=27689 us=3519597 sha=45381 dec=0
+STD 4 idx=5 len=27689 us=3498733 sha=45111 dec=0
+STD 5 idx=6 len=27689 us=3540768 sha=45651 dec=0
+STD 6 idx=7 len=27689 us=3575627 sha=46101 dec=0
+STD 7 idx=8 len=27689 us=3505663 sha=45201 dec=0
+STD 8 idx=9 len=27689 us=3498733 sha=45111 dec=0
+STD 9 idx=10 len=27689 us=3526796 sha=45471 dec=0
+STD 10 idx=11 len=27689 us=3505851 sha=45201 dec=0
+DHBS end run=0 board=dwm1001 set=XMSSMT 60/12 pairs=11 std_mean_us=3522269 delta_mean_us=289667 std_mean_sha=45413 delta_mean_sha=3734 mismatches=0 stack_free=3944 stack_size=6144

@@ -1,0 +1,8 @@
+cpu= ARMv7 Processor rev 7 (v7l) freq= gov=
+DHBS end run=0 board=linux-armv7l set=XMSS 10 pairs=600 std_mean_us=30288 delta_mean_us=30340 std_mean_sha=3708 delta_mean_sha=3708 mismatches=0 stack_free=0 stack_size=0
+DHBS end run=0 board=linux-armv7l set=XMSSMT 20/2 pairs=408 std_mean_us=59378 delta_mean_us=30235 std_mean_sha=7285 delta_mean_sha=3721 mismatches=0 stack_free=0 stack_size=0
+DHBS end run=0 board=linux-armv7l set=XMSSMT 40/4 pairs=244 std_mean_us=72895 delta_mean_us=30406 std_mean_sha=14507 delta_mean_sha=3725 mismatches=0 stack_free=0 stack_size=0
+DHBS end run=0 board=linux-armv7l set=XMSSMT 60/12 pairs=98 std_mean_us=184191 delta_mean_us=15432 std_mean_sha=45336 delta_mean_sha=3789 mismatches=0 stack_free=0 stack_size=0
+DHBS end run=0 board=linux-armv7l set=LMS H10 pairs=600 std_mean_us=17233 delta_mean_us=17220 std_mean_sha=4492 delta_mean_sha=4492 mismatches=0 stack_free=0 stack_size=0
+DHBS end run=0 board=linux-armv7l set=HSS 2xH10 pairs=600 std_mean_us=34973 delta_mean_us=17236 std_mean_sha=9123 delta_mean_sha=4492 mismatches=0 stack_free=0 stack_size=0
+DHBS end run=0 board=linux-armv7l set=HSS 4xH5 pairs=451 std_mean_us=68564 delta_mean_us=17805 std_mean_sha=17903 delta_mean_sha=4652 mismatches=0 stack_free=0 stack_size=0

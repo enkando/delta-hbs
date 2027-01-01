@@ -1,0 +1,25 @@
+PKT 0 idx=0 c=60 len=27689 us=8954914 sha=45381 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2185 us=801573 sha=4062 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2217 us=694597 sha=3522 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2185 us=730485 sha=3702 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2249 us=730495 sha=3702 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2185 us=677169 sha=3432 dec=0 exp=0
+STD 0 idx=1 len=27689 us=9026001 sha=45741 dec=0
+STD 1 idx=2 len=27689 us=8919361 sha=45201 dec=0
+STD 2 idx=3 len=27689 us=8954902 sha=45381 dec=0
+STD 3 idx=4 len=27689 us=8950464 sha=45381 dec=0
+STD 4 idx=5 len=27689 us=8901596 sha=45111 dec=0
+DHBS end run=0 board=samr34-xpro set=XMSSMT 60/12 pairs=5 std_mean_us=8950464 delta_mean_us=726863 std_mean_sha=45363 delta_mean_sha=3684 mismatches=0 stack_free=3896 stack_size=6144
+DHBS begin run=1 board=samr34-xpro set=XMSSMT 60/12 init=0 state=4224 rx_struct=4432 nstream=6 nstd=5
+PKT 0 idx=0 c=60 len=27689 us=8954915 sha=45381 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2185 us=801573 sha=4062 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2217 us=694597 sha=3522 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2185 us=730486 sha=3702 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2249 us=730495 sha=3702 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2185 us=677169 sha=3432 dec=0 exp=0
+STD 0 idx=1 len=27689 us=9026002 sha=45741 dec=0
+STD 1 idx=2 len=27689 us=8919361 sha=45201 dec=0
+STD 2 idx=3 len=27689 us=8954902 sha=45381 dec=0
+STD 3 idx=4 len=27689 us=8950464 sha=45381 dec=0
+STD 4 idx=5 len=27689 us=8901596 sha=45111 dec=0
+DHBS end run=1 board=samr34-xpro set=XMSSMT 60/12 pairs=5 std_mean_us=8950465 delta_mean_us=726864 std_mean_sha=45363 delta_mean_sha=3684 mismatches=0 stack_free=3896 stack_size=6144

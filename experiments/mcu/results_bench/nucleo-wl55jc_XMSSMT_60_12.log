@@ -1,0 +1,13 @@
+DHBS begin run=0 board=nucleo-wl55jc set=XMSSMT 60/12 init=0 state=4224 rx_struct=4432 nstream=6 nstd=5
+PKT 0 idx=0 c=60 len=27689 us=4668527 sha=45381 dec=0 exp=0
+PKT 1 idx=1 c=0 len=2185 us=417997 sha=4062 dec=0 exp=0
+PKT 2 idx=2 c=1 len=2217 us=362232 sha=3522 dec=0 exp=0
+PKT 3 idx=3 c=0 len=2185 us=380812 sha=3702 dec=0 exp=0
+PKT 4 idx=4 c=2 len=2249 us=380944 sha=3702 dec=0 exp=0
+PKT 5 idx=5 c=0 len=2185 us=353034 sha=3432 dec=0 exp=0
+STD 0 idx=1 len=27689 us=4705691 sha=45741 dec=0
+STD 1 idx=2 len=27689 us=4649895 sha=45201 dec=0
+STD 2 idx=3 len=27689 us=4668616 sha=45381 dec=0
+STD 3 idx=4 len=27689 us=4668309 sha=45381 dec=0
+STD 4 idx=5 len=27689 us=4640940 sha=45111 dec=0
+DHBS end run=0 board=nucleo-wl55jc set=XMSSMT 60/12 pairs=5 std_mean_us=4666690 delta_mean_us=379003 std_mean_sha=45363 delta_mean_sha=3684 mismatches=0 stack_free=3904 stack_size=6144

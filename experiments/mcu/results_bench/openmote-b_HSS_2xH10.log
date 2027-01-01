@@ -1,0 +1,369 @@
+PKT 0 idx=0 c=20 len=2964 us=1924398 sha=8752 dec=0 exp=0
+PKT 1 idx=1 c=0 len=1136 us=1186421 sha=5396 dec=0 exp=0
+PKT 2 idx=2 c=1 len=1168 us=906129 sha=4121 dec=0 exp=0
+PKT 3 idx=3 c=0 len=1136 us=962169 sha=4376 dec=0 exp=0
+PKT 4 idx=4 c=2 len=1200 us=962198 sha=4376 dec=0 exp=0
+PKT 5 idx=5 c=0 len=1136 us=1018237 sha=4631 dec=0 exp=0
+PKT 6 idx=6 c=1 len=1168 us=962177 sha=4376 dec=0 exp=0
+PKT 7 idx=7 c=0 len=1136 us=906100 sha=4121 dec=0 exp=0
+PKT 8 idx=8 c=3 len=1232 us=1186453 sha=5396 dec=0 exp=0
+PKT 9 idx=9 c=0 len=1136 us=1018237 sha=4631 dec=0 exp=0
+PKT 10 idx=10 c=1 len=1168 us=962176 sha=4376 dec=0 exp=0
+PKT 11 idx=11 c=0 len=1136 us=850046 sha=3866 dec=0 exp=0
+PKT 12 idx=12 c=2 len=1200 us=906102 sha=4121 dec=0 exp=0
+PKT 13 idx=13 c=0 len=1136 us=962170 sha=4376 dec=0 exp=0
+PKT 14 idx=14 c=1 len=1168 us=962177 sha=4376 dec=0 exp=0
+PKT 15 idx=15 c=0 len=1136 us=962202 sha=4376 dec=0 exp=0
+PKT 16 idx=16 c=4 len=1264 us=906126 sha=4121 dec=0 exp=0
+PKT 17 idx=17 c=0 len=1136 us=906079 sha=4121 dec=0 exp=0
+PKT 18 idx=18 c=1 len=1168 us=906109 sha=4121 dec=0 exp=0
+PKT 19 idx=19 c=0 len=1136 us=906134 sha=4121 dec=0 exp=0
+PKT 20 idx=20 c=2 len=1200 us=962190 sha=4376 dec=0 exp=0
+PKT 21 idx=21 c=0 len=1136 us=1018218 sha=4631 dec=0 exp=0
+PKT 22 idx=22 c=1 len=1168 us=962176 sha=4376 dec=0 exp=0
+PKT 23 idx=23 c=0 len=1136 us=962202 sha=4376 dec=0 exp=0
+PKT 24 idx=24 c=3 len=1232 us=962173 sha=4376 dec=0 exp=0
+PKT 25 idx=25 c=0 len=1136 us=850032 sha=3866 dec=0 exp=0
+PKT 26 idx=26 c=1 len=1168 us=962176 sha=4376 dec=0 exp=0
+PKT 27 idx=27 c=0 len=1136 us=962182 sha=4376 dec=0 exp=0
+PKT 28 idx=28 c=2 len=1200 us=962170 sha=4376 dec=0 exp=0
+PKT 29 idx=29 c=0 len=1136 us=1074260 sha=4886 dec=1 exp=1
+PKT 30 idx=30 c=1 len=1168 us=962177 sha=4376 dec=0 exp=0
+PKT 31 idx=31 c=0 len=1136 us=1018269 sha=4631 dec=0 exp=0
+PKT 32 idx=32 c=5 len=1296 us=1074265 sha=4886 dec=1 exp=1
+PKT 33 idx=33 c=5 len=1296 us=906081 sha=4121 dec=0 exp=0
+PKT 34 idx=34 c=1 len=1168 us=1074312 sha=4886 dec=0 exp=0
+PKT 35 idx=35 c=0 len=1136 us=1018251 sha=4631 dec=0 exp=0
+PKT 36 idx=36 c=2 len=1200 us=1074287 sha=4886 dec=0 exp=0
+PKT 37 idx=37 c=0 len=1136 us=1130334 sha=5141 dec=0 exp=0
+PKT 38 idx=38 c=1 len=1168 us=1074313 sha=4886 dec=0 exp=0
+PKT 39 idx=39 c=0 len=1136 us=1130387 sha=5141 dec=0 exp=0
+PKT 40 idx=40 c=3 len=1232 us=1074308 sha=4886 dec=0 exp=0
+PKT 41 idx=41 c=0 len=1136 us=962148 sha=4376 dec=0 exp=0
+PKT 42 idx=42 c=1 len=1168 us=1018245 sha=4631 dec=0 exp=0
+PKT 43 idx=43 c=0 len=1136 us=850065 sha=3866 dec=0 exp=0
+PKT 44 idx=44 c=2 len=1200 us=906103 sha=4121 dec=0 exp=0
+PKT 45 idx=45 c=0 len=1136 us=962170 sha=4376 dec=0 exp=0
+PKT 46 idx=46 c=1 len=1168 us=906108 sha=4121 dec=0 exp=0
+PKT 47 idx=47 c=0 len=1136 us=962182 sha=4376 dec=0 exp=0
+PKT 48 idx=48 c=4 len=1264 us=793989 sha=3611 dec=0 exp=0
+PKT 49 idx=49 c=0 len=1136 us=962148 sha=4376 dec=0 exp=0
+PKT 50 idx=50 c=1 len=1168 us=962177 sha=4376 dec=0 exp=0
+PKT 51 idx=51 c=0 len=1136 us=962182 sha=4376 dec=0 exp=0
+PKT 52 idx=52 c=2 len=1200 us=1186424 sha=5396 dec=0 exp=0
+PKT 53 idx=53 c=0 len=1136 us=962169 sha=4376 dec=0 exp=0
+PKT 54 idx=54 c=1 len=1168 us=850060 sha=3866 dec=0 exp=0
+PKT 55 idx=55 c=0 len=1136 us=1074318 sha=4886 dec=0 exp=0
+PKT 56 idx=56 c=3 len=1232 us=850056 sha=3866 dec=0 exp=0
+PKT 57 idx=57 c=0 len=1136 us=1186400 sha=5396 dec=0 exp=0
+PKT 58 idx=58 c=1 len=1168 us=1074313 sha=4886 dec=0 exp=0
+PKT 59 idx=59 c=0 len=1136 us=1074318 sha=4886 dec=0 exp=0
+PKT 60 idx=60 c=2 len=1200 us=1130375 sha=5141 dec=0 exp=0
+PKT 61 idx=61 c=0 len=1136 us=1074285 sha=4886 dec=0 exp=0
+PKT 62 idx=62 c=1 len=1168 us=962177 sha=4376 dec=0 exp=0
+PKT 63 idx=63 c=0 len=1136 us=962202 sha=4376 dec=0 exp=0
+PKT 64 idx=64 c=6 len=1328 us=1018244 sha=4631 dec=0 exp=0
+PKT 65 idx=65 c=0 len=1136 us=1074283 sha=4886 dec=0 exp=0
+PKT 66 idx=66 c=1 len=1168 us=962177 sha=4376 dec=0 exp=0
+PKT 67 idx=67 c=0 len=1136 us=850047 sha=3866 dec=0 exp=0
+PKT 68 idx=68 c=2 len=1200 us=1074286 sha=4886 dec=0 exp=0
+PKT 69 idx=69 c=0 len=1136 us=906082 sha=4121 dec=0 exp=0
+PKT 70 idx=70 c=1 len=1168 us=962197 sha=4376 dec=0 exp=0
+PKT 71 idx=71 c=0 len=1136 us=1018250 sha=4631 dec=0 exp=0
+PKT 72 idx=72 c=3 len=1232 us=793989 sha=3611 dec=0 exp=0
+PKT 73 idx=73 c=0 len=1136 us=1130352 sha=5141 dec=0 exp=0
+PKT 74 idx=74 c=1 len=1168 us=962176 sha=4376 dec=0 exp=0
+PKT 75 idx=75 c=0 len=1136 us=906114 sha=4121 dec=0 exp=0
+PKT 76 idx=76 c=2 len=1200 us=962190 sha=4376 dec=0 exp=0
+PKT 77 idx=77 c=0 len=1136 us=1018218 sha=4631 dec=0 exp=0
+PKT 78 idx=78 c=1 len=1168 us=906128 sha=4121 dec=0 exp=0
+PKT 79 idx=79 c=0 len=1136 us=1074318 sha=4886 dec=0 exp=0
+PKT 80 idx=80 c=4 len=1264 us=850057 sha=3866 dec=0 exp=0
+PKT 81 idx=81 c=0 len=1136 us=1186400 sha=5396 dec=0 exp=0
+PKT 82 idx=82 c=1 len=1168 us=850060 sha=3866 dec=0 exp=0
+PKT 83 idx=83 c=0 len=1136 us=1018271 sha=4631 dec=0 exp=0
+PKT 84 idx=84 c=2 len=1200 us=906102 sha=4121 dec=0 exp=0
+PKT 85 idx=85 c=0 len=1136 us=1074285 sha=4886 dec=0 exp=0
+PKT 86 idx=86 c=1 len=1168 us=906130 sha=4121 dec=0 exp=0
+PKT 87 idx=87 c=0 len=1136 us=906133 sha=4121 dec=0 exp=0
+PKT 88 idx=88 c=3 len=1232 us=906125 sha=4121 dec=0 exp=0
+PKT 89 idx=89 c=0 len=1136 us=1018215 sha=4631 dec=0 exp=0
+PKT 90 idx=90 c=1 len=1168 us=906128 sha=4121 dec=0 exp=0
+PKT 91 idx=91 c=0 len=1136 us=850066 sha=3866 dec=0 exp=0
+PKT 92 idx=92 c=2 len=1200 us=962170 sha=4376 dec=0 exp=0
+STD 0 idx=1 len=2964 us=2204724 sha=10027 dec=0
+STD 1 idx=2 len=2964 us=1924303 sha=8752 dec=0
+STD 2 idx=3 len=2964 us=1980451 sha=9007 dec=0
+STD 3 idx=4 len=2964 us=1980371 sha=9007 dec=0
+STD 4 idx=5 len=2964 us=2036520 sha=9262 dec=0
+STD 5 idx=6 len=2964 us=1980351 sha=9007 dec=0
+STD 6 idx=7 len=2964 us=1924383 sha=8752 dec=0
+STD 7 idx=8 len=2964 us=2204623 sha=10027 dec=0
+STD 8 idx=9 len=2964 us=2036520 sha=9262 dec=0
+STD 9 idx=10 len=2964 us=1980352 sha=9007 dec=0
+STD 10 idx=11 len=2964 us=1868330 sha=8497 dec=0
+STD 11 idx=12 len=2964 us=1924385 sha=8752 dec=0
+STD 12 idx=13 len=2964 us=1980430 sha=9007 dec=0
+STD 13 idx=14 len=2964 us=1980371 sha=9007 dec=0
+STD 14 idx=15 len=2964 us=1980445 sha=9007 dec=0
+STD 15 idx=16 len=2964 us=1924404 sha=8752 dec=0
+STD 16 idx=17 len=2964 us=1924382 sha=8752 dec=0
+STD 17 idx=18 len=2964 us=1924304 sha=8752 dec=0
+STD 18 idx=19 len=2964 us=1924377 sha=8752 dec=0
+STD 19 idx=20 len=2964 us=1980453 sha=9007 dec=0
+STD 20 idx=21 len=2964 us=2036498 sha=9262 dec=0
+STD 21 idx=22 len=2964 us=1980372 sha=9007 dec=0
+STD 22 idx=23 len=2964 us=1980445 sha=9007 dec=0
+STD 23 idx=24 len=2964 us=1980472 sha=9007 dec=0
+STD 24 idx=25 len=2964 us=1868314 sha=8497 dec=0
+STD 25 idx=26 len=2964 us=1980372 sha=9007 dec=0
+STD 26 idx=27 len=2964 us=1980444 sha=9007 dec=0
+STD 27 idx=28 len=2964 us=1980472 sha=9007 dec=0
+STD 28 idx=30 len=2964 us=1980431 sha=9007 dec=0
+STD 29 idx=31 len=2964 us=2036441 sha=9262 dec=0
+STD 30 idx=33 len=2964 us=1924376 sha=8752 dec=0
+STD 31 idx=34 len=2964 us=2092588 sha=9517 dec=0
+STD 32 idx=35 len=2964 us=2036518 sha=9262 dec=0
+STD 33 idx=36 len=2964 us=2092489 sha=9517 dec=0
+STD 34 idx=37 len=2964 us=2148628 sha=9772 dec=0
+STD 35 idx=38 len=2964 us=2092589 sha=9517 dec=0
+STD 36 idx=39 len=2964 us=2148635 sha=9772 dec=0
+STD 37 idx=40 len=2964 us=2092489 sha=9517 dec=0
+STD 38 idx=41 len=2964 us=1980445 sha=9007 dec=0
+STD 39 idx=42 len=2964 us=2036521 sha=9262 dec=0
+STD 40 idx=43 len=2964 us=1868314 sha=8497 dec=0
+STD 41 idx=44 len=2964 us=1924304 sha=8752 dec=0
+STD 42 idx=45 len=2964 us=1980445 sha=9007 dec=0
+STD 43 idx=46 len=2964 us=1924404 sha=8752 dec=0
+STD 44 idx=47 len=2964 us=1980449 sha=9007 dec=0
+STD 45 idx=48 len=2964 us=1812168 sha=8242 dec=0
+STD 46 idx=49 len=2964 us=1980464 sha=9007 dec=0
+STD 47 idx=50 len=2964 us=1980453 sha=9007 dec=0
+STD 48 idx=51 len=2964 us=1980449 sha=9007 dec=0
+STD 49 idx=52 len=2964 us=2204605 sha=10027 dec=0
+STD 50 idx=53 len=2964 us=1980465 sha=9007 dec=0
+STD 51 idx=54 len=2964 us=1868335 sha=8497 dec=0
+STD 52 idx=55 len=2964 us=2092566 sha=9517 dec=0
+STD 53 idx=56 len=2964 us=1868236 sha=8497 dec=0
+STD 54 idx=57 len=2964 us=2204697 sha=10027 dec=0
+STD 55 idx=58 len=2964 us=2092589 sha=9517 dec=0
+STD 56 idx=59 len=2964 us=2092567 sha=9517 dec=0
+STD 57 idx=60 len=2964 us=2148557 sha=9772 dec=0
+STD 58 idx=61 len=2964 us=2092582 sha=9517 dec=0
+STD 59 idx=62 len=2964 us=1980453 sha=9007 dec=0
+STD 60 idx=63 len=2964 us=1980430 sha=9007 dec=0
+STD 61 idx=64 len=2964 us=2036420 sha=9262 dec=0
+STD 62 idx=65 len=2964 us=2092581 sha=9517 dec=0
+STD 63 idx=66 len=2964 us=1980473 sha=9007 dec=0
+STD 64 idx=67 len=2964 us=1868314 sha=8497 dec=0
+STD 65 idx=68 len=2964 us=2092489 sha=9517 dec=0
+STD 66 idx=69 len=2964 us=1924396 sha=8752 dec=0
+STD 67 idx=70 len=2964 us=1980452 sha=9007 dec=0
+STD 68 idx=71 len=2964 us=2036499 sha=9262 dec=0
+STD 69 idx=72 len=2964 us=1812168 sha=8242 dec=0
+STD 70 idx=73 len=2964 us=2148649 sha=9772 dec=0
+STD 71 idx=74 len=2964 us=1980452 sha=9007 dec=0
+STD 72 idx=75 len=2964 us=1924381 sha=8752 dec=0
+STD 73 idx=76 len=2964 us=1980372 sha=9007 dec=0
+STD 74 idx=77 len=2964 us=2036513 sha=9262 dec=0
+STD 75 idx=78 len=2964 us=1924404 sha=8752 dec=0
+STD 76 idx=79 len=2964 us=2092567 sha=9517 dec=0
+STD 77 idx=80 len=2964 us=1868236 sha=8497 dec=0
+STD 78 idx=81 len=2964 us=2204697 sha=10027 dec=0
+STD 79 idx=82 len=2964 us=1868337 sha=8497 dec=0
+STD 80 idx=83 len=2964 us=2036517 sha=9262 dec=0
+STD 81 idx=84 len=2964 us=1924285 sha=8752 dec=0
+STD 82 idx=85 len=2964 us=2092561 sha=9517 dec=0
+STD 83 idx=86 len=2964 us=1924405 sha=8752 dec=0
+STD 84 idx=87 len=2964 us=1924381 sha=8752 dec=0
+STD 85 idx=88 len=2964 us=1924303 sha=8752 dec=0
+STD 86 idx=89 len=2964 us=2036513 sha=9262 dec=0
+STD 87 idx=90 len=2964 us=1924406 sha=8752 dec=0
+STD 88 idx=91 len=2964 us=1868314 sha=8497 dec=0
+STD 89 idx=92 len=2964 us=1980372 sha=9007 dec=0
+DHBS end run=0 board=openmote-b set=HSS 2xH10 pairs=90 std_mean_us=1996000 delta_mean_us=977749 std_mean_sha=9077 delta_mean_sha=4446 mismatches=0 stack_free=4688 stack_size=6144
+DHBS begin run=1 board=openmote-b set=HSS 2xH10 init=0 state=1376 rx_struct=1392 nstream=93 nstd=90
+PKT 0 idx=0 c=20 len=2964 us=1924397 sha=8752 dec=0 exp=0
+PKT 1 idx=1 c=0 len=1136 us=1186421 sha=5396 dec=0 exp=0
+PKT 2 idx=2 c=1 len=1168 us=906129 sha=4121 dec=0 exp=0
+PKT 3 idx=3 c=0 len=1136 us=962169 sha=4376 dec=0 exp=0
+PKT 4 idx=4 c=2 len=1200 us=962179 sha=4376 dec=0 exp=0
+PKT 5 idx=5 c=0 len=1136 us=1018237 sha=4631 dec=0 exp=0
+PKT 6 idx=6 c=1 len=1168 us=962197 sha=4376 dec=0 exp=0
+PKT 7 idx=7 c=0 len=1136 us=906120 sha=4121 dec=0 exp=0
+PKT 8 idx=8 c=3 len=1232 us=1186432 sha=5396 dec=0 exp=0
+PKT 9 idx=9 c=0 len=1136 us=1018237 sha=4631 dec=0 exp=0
+PKT 10 idx=10 c=1 len=1168 us=962196 sha=4376 dec=0 exp=0
+PKT 11 idx=11 c=0 len=1136 us=850066 sha=3866 dec=0 exp=0
+PKT 12 idx=12 c=2 len=1200 us=906103 sha=4121 dec=0 exp=0
+PKT 13 idx=13 c=0 len=1136 us=962150 sha=4376 dec=0 exp=0
+PKT 14 idx=14 c=1 len=1168 us=962176 sha=4376 dec=0 exp=0
+PKT 15 idx=15 c=0 len=1136 us=962182 sha=4376 dec=0 exp=0
+PKT 16 idx=16 c=4 len=1264 us=906125 sha=4121 dec=0 exp=0
+PKT 17 idx=17 c=0 len=1136 us=906100 sha=4121 dec=0 exp=0
+PKT 18 idx=18 c=1 len=1168 us=906108 sha=4121 dec=0 exp=0
+PKT 19 idx=19 c=0 len=1136 us=906114 sha=4121 dec=0 exp=0
+PKT 20 idx=20 c=2 len=1200 us=962190 sha=4376 dec=0 exp=0
+PKT 21 idx=21 c=0 len=1136 us=1018217 sha=4631 dec=0 exp=0
+PKT 22 idx=22 c=1 len=1168 us=962177 sha=4376 dec=0 exp=0
+PKT 23 idx=23 c=0 len=1136 us=962182 sha=4376 dec=0 exp=0
+PKT 24 idx=24 c=3 len=1232 us=962172 sha=4376 dec=0 exp=0
+PKT 25 idx=25 c=0 len=1136 us=850032 sha=3866 dec=0 exp=0
+PKT 26 idx=26 c=1 len=1168 us=962176 sha=4376 dec=0 exp=0
+PKT 27 idx=27 c=0 len=1136 us=962202 sha=4376 dec=0 exp=0
+PKT 28 idx=28 c=2 len=1200 us=962171 sha=4376 dec=0 exp=0
+PKT 29 idx=29 c=0 len=1136 us=1074260 sha=4886 dec=1 exp=1
+PKT 30 idx=30 c=1 len=1168 us=962196 sha=4376 dec=0 exp=0
+PKT 31 idx=31 c=0 len=1136 us=1018250 sha=4631 dec=0 exp=0
+PKT 32 idx=32 c=5 len=1296 us=1074285 sha=4886 dec=1 exp=1
+PKT 33 idx=33 c=5 len=1296 us=906101 sha=4121 dec=0 exp=0
+PKT 34 idx=34 c=1 len=1168 us=1074292 sha=4886 dec=0 exp=0
+PKT 35 idx=35 c=0 len=1136 us=1018251 sha=4631 dec=0 exp=0
+PKT 36 idx=36 c=2 len=1200 us=1074306 sha=4886 dec=0 exp=0
+PKT 37 idx=37 c=0 len=1136 us=1130334 sha=5141 dec=0 exp=0
+PKT 38 idx=38 c=1 len=1168 us=1074312 sha=4886 dec=0 exp=0
+PKT 39 idx=39 c=0 len=1136 us=1130386 sha=5141 dec=0 exp=0
+PKT 40 idx=40 c=3 len=1232 us=1074309 sha=4886 dec=0 exp=0
+PKT 41 idx=41 c=0 len=1136 us=962147 sha=4376 dec=0 exp=0
+PKT 42 idx=42 c=1 len=1168 us=1018245 sha=4631 dec=0 exp=0
+PKT 43 idx=43 c=0 len=1136 us=850065 sha=3866 dec=0 exp=0
+PKT 44 idx=44 c=2 len=1200 us=906102 sha=4121 dec=0 exp=0
+PKT 45 idx=45 c=0 len=1136 us=962150 sha=4376 dec=0 exp=0
+PKT 46 idx=46 c=1 len=1168 us=906128 sha=4121 dec=0 exp=0
+PKT 47 idx=47 c=0 len=1136 us=962182 sha=4376 dec=0 exp=0
+PKT 48 idx=48 c=4 len=1264 us=794009 sha=3611 dec=0 exp=0
+PKT 49 idx=49 c=0 len=1136 us=962148 sha=4376 dec=0 exp=0
+PKT 50 idx=50 c=1 len=1168 us=962196 sha=4376 dec=0 exp=0
+PKT 51 idx=51 c=0 len=1136 us=962182 sha=4376 dec=0 exp=0
+PKT 52 idx=52 c=2 len=1200 us=1186423 sha=5396 dec=0 exp=0
+PKT 53 idx=53 c=0 len=1136 us=962150 sha=4376 dec=0 exp=0
+PKT 54 idx=54 c=1 len=1168 us=850060 sha=3866 dec=0 exp=0
+PKT 55 idx=55 c=0 len=1136 us=1074318 sha=4886 dec=0 exp=0
+PKT 56 idx=56 c=3 len=1232 us=850056 sha=3866 dec=0 exp=0
+PKT 57 idx=57 c=0 len=1136 us=1186400 sha=5396 dec=0 exp=0
+PKT 58 idx=58 c=1 len=1168 us=1074293 sha=4886 dec=0 exp=0
+PKT 59 idx=59 c=0 len=1136 us=1074298 sha=4886 dec=0 exp=0
+PKT 60 idx=60 c=2 len=1200 us=1130375 sha=5141 dec=0 exp=0
+PKT 61 idx=61 c=0 len=1136 us=1074285 sha=4886 dec=0 exp=0
+PKT 62 idx=62 c=1 len=1168 us=962177 sha=4376 dec=0 exp=0
+PKT 63 idx=63 c=0 len=1136 us=962182 sha=4376 dec=0 exp=0
+PKT 64 idx=64 c=6 len=1328 us=1018244 sha=4631 dec=0 exp=0
+PKT 65 idx=65 c=0 len=1136 us=1074285 sha=4886 dec=0 exp=0
+PKT 66 idx=66 c=1 len=1168 us=962196 sha=4376 dec=0 exp=0
+PKT 67 idx=67 c=0 len=1136 us=850066 sha=3866 dec=0 exp=0
+PKT 68 idx=68 c=2 len=1200 us=1074307 sha=4886 dec=0 exp=0
+PKT 69 idx=69 c=0 len=1136 us=906081 sha=4121 dec=0 exp=0
+PKT 70 idx=70 c=1 len=1168 us=962176 sha=4376 dec=0 exp=0
+PKT 71 idx=71 c=0 len=1136 us=1018251 sha=4631 dec=0 exp=0
+PKT 72 idx=72 c=3 len=1232 us=794007 sha=3611 dec=0 exp=0
+PKT 73 idx=73 c=0 len=1136 us=1130332 sha=5141 dec=0 exp=0
+PKT 74 idx=74 c=1 len=1168 us=962196 sha=4376 dec=0 exp=0
+PKT 75 idx=75 c=0 len=1136 us=906133 sha=4121 dec=0 exp=0
+PKT 76 idx=76 c=2 len=1200 us=962171 sha=4376 dec=0 exp=0
+PKT 77 idx=77 c=0 len=1136 us=1018218 sha=4631 dec=0 exp=0
+PKT 78 idx=78 c=1 len=1168 us=906128 sha=4121 dec=0 exp=0
+PKT 79 idx=79 c=0 len=1136 us=1074319 sha=4886 dec=0 exp=0
+PKT 80 idx=80 c=4 len=1264 us=850057 sha=3866 dec=0 exp=0
+PKT 81 idx=81 c=0 len=1136 us=1186400 sha=5396 dec=0 exp=0
+PKT 82 idx=82 c=1 len=1168 us=850061 sha=3866 dec=0 exp=0
+PKT 83 idx=83 c=0 len=1136 us=1018250 sha=4631 dec=0 exp=0
+PKT 84 idx=84 c=2 len=1200 us=906122 sha=4121 dec=0 exp=0
+PKT 85 idx=85 c=0 len=1136 us=1074266 sha=4886 dec=0 exp=0
+PKT 86 idx=86 c=1 len=1168 us=906109 sha=4121 dec=0 exp=0
+PKT 87 idx=87 c=0 len=1136 us=906133 sha=4121 dec=0 exp=0
+PKT 88 idx=88 c=3 len=1232 us=906123 sha=4121 dec=0 exp=0
+PKT 89 idx=89 c=0 len=1136 us=1018215 sha=4631 dec=0 exp=0
+PKT 90 idx=90 c=1 len=1168 us=906128 sha=4121 dec=0 exp=0
+PKT 91 idx=91 c=0 len=1136 us=850066 sha=3866 dec=0 exp=0
+PKT 92 idx=92 c=2 len=1200 us=962191 sha=4376 dec=0 exp=0
+STD 0 idx=1 len=2964 us=2204705 sha=10027 dec=0
+STD 1 idx=2 len=2964 us=1924303 sha=8752 dec=0
+STD 2 idx=3 len=2964 us=1980451 sha=9007 dec=0
+STD 3 idx=4 len=2964 us=1980372 sha=9007 dec=0
+STD 4 idx=5 len=2964 us=2036520 sha=9262 dec=0
+STD 5 idx=6 len=2964 us=1980371 sha=9007 dec=0
+STD 6 idx=7 len=2964 us=1924383 sha=8752 dec=0
+STD 7 idx=8 len=2964 us=2204603 sha=10027 dec=0
+STD 8 idx=9 len=2964 us=2036519 sha=9262 dec=0
+STD 9 idx=10 len=2964 us=1980372 sha=9007 dec=0
+STD 10 idx=11 len=2964 us=1868328 sha=8497 dec=0
+STD 11 idx=12 len=2964 us=1924404 sha=8752 dec=0
+STD 12 idx=13 len=2964 us=1980430 sha=9007 dec=0
+STD 13 idx=14 len=2964 us=1980372 sha=9007 dec=0
+STD 14 idx=15 len=2964 us=1980445 sha=9007 dec=0
+STD 15 idx=16 len=2964 us=1924404 sha=8752 dec=0
+STD 16 idx=17 len=2964 us=1924382 sha=8752 dec=0
+STD 17 idx=18 len=2964 us=1924304 sha=8752 dec=0
+STD 18 idx=19 len=2964 us=1924396 sha=8752 dec=0
+STD 19 idx=20 len=2964 us=1980452 sha=9007 dec=0
+STD 20 idx=21 len=2964 us=2036498 sha=9262 dec=0
+STD 21 idx=22 len=2964 us=1980352 sha=9007 dec=0
+STD 22 idx=23 len=2964 us=1980464 sha=9007 dec=0
+STD 23 idx=24 len=2964 us=1980453 sha=9007 dec=0
+STD 24 idx=25 len=2964 us=1868314 sha=8497 dec=0
+STD 25 idx=26 len=2964 us=1980372 sha=9007 dec=0
+STD 26 idx=27 len=2964 us=1980444 sha=9007 dec=0
+STD 27 idx=28 len=2964 us=1980473 sha=9007 dec=0
+STD 28 idx=30 len=2964 us=1980431 sha=9007 dec=0
+STD 29 idx=31 len=2964 us=2036421 sha=9262 dec=0
+STD 30 idx=33 len=2964 us=1924396 sha=8752 dec=0
+STD 31 idx=34 len=2964 us=2092588 sha=9517 dec=0
+STD 32 idx=35 len=2964 us=2036499 sha=9262 dec=0
+STD 33 idx=36 len=2964 us=2092488 sha=9517 dec=0
+STD 34 idx=37 len=2964 us=2148629 sha=9772 dec=0
+STD 35 idx=38 len=2964 us=2092569 sha=9517 dec=0
+STD 36 idx=39 len=2964 us=2148615 sha=9772 dec=0
+STD 37 idx=40 len=2964 us=2092488 sha=9517 dec=0
+STD 38 idx=41 len=2964 us=1980465 sha=9007 dec=0
+STD 39 idx=42 len=2964 us=2036521 sha=9262 dec=0
+STD 40 idx=43 len=2964 us=1868314 sha=8497 dec=0
+STD 41 idx=44 len=2964 us=1924304 sha=8752 dec=0
+STD 42 idx=45 len=2964 us=1980444 sha=9007 dec=0
+STD 43 idx=46 len=2964 us=1924385 sha=8752 dec=0
+STD 44 idx=47 len=2964 us=1980450 sha=9007 dec=0
+STD 45 idx=48 len=2964 us=1812167 sha=8242 dec=0
+STD 46 idx=49 len=2964 us=1980465 sha=9007 dec=0
+STD 47 idx=50 len=2964 us=1980451 sha=9007 dec=0
+STD 48 idx=51 len=2964 us=1980450 sha=9007 dec=0
+STD 49 idx=52 len=2964 us=2204605 sha=10027 dec=0
+STD 50 idx=53 len=2964 us=1980464 sha=9007 dec=0
+STD 51 idx=54 len=2964 us=1868336 sha=8497 dec=0
+STD 52 idx=55 len=2964 us=2092567 sha=9517 dec=0
+STD 53 idx=56 len=2964 us=1868236 sha=8497 dec=0
+STD 54 idx=57 len=2964 us=2204697 sha=10027 dec=0
+STD 55 idx=58 len=2964 us=2092569 sha=9517 dec=0
+STD 56 idx=59 len=2964 us=2092546 sha=9517 dec=0
+STD 57 idx=60 len=2964 us=2148537 sha=9772 dec=0
+STD 58 idx=61 len=2964 us=2092582 sha=9517 dec=0
+STD 59 idx=62 len=2964 us=1980472 sha=9007 dec=0
+STD 60 idx=63 len=2964 us=1980430 sha=9007 dec=0
+STD 61 idx=64 len=2964 us=2036420 sha=9262 dec=0
+STD 62 idx=65 len=2964 us=2092561 sha=9517 dec=0
+STD 63 idx=66 len=2964 us=1980453 sha=9007 dec=0
+STD 64 idx=67 len=2964 us=1868313 sha=8497 dec=0
+STD 65 idx=68 len=2964 us=2092488 sha=9517 dec=0
+STD 66 idx=69 len=2964 us=1924395 sha=8752 dec=0
+STD 67 idx=70 len=2964 us=1980452 sha=9007 dec=0
+STD 68 idx=71 len=2964 us=2036499 sha=9262 dec=0
+STD 69 idx=72 len=2964 us=1812167 sha=8242 dec=0
+STD 70 idx=73 len=2964 us=2148649 sha=9772 dec=0
+STD 71 idx=74 len=2964 us=1980452 sha=9007 dec=0
+STD 72 idx=75 len=2964 us=1924362 sha=8752 dec=0
+STD 73 idx=76 len=2964 us=1980373 sha=9007 dec=0
+STD 74 idx=77 len=2964 us=2036512 sha=9262 dec=0
+STD 75 idx=78 len=2964 us=1924404 sha=8752 dec=0
+STD 76 idx=79 len=2964 us=2092566 sha=9517 dec=0
+STD 77 idx=80 len=2964 us=1868236 sha=8497 dec=0
+STD 78 idx=81 len=2964 us=2204698 sha=10027 dec=0
+STD 79 idx=82 len=2964 us=1868336 sha=8497 dec=0
+STD 80 idx=83 len=2964 us=2036498 sha=9262 dec=0
+STD 81 idx=84 len=2964 us=1924305 sha=8752 dec=0
+STD 82 idx=85 len=2964 us=2092581 sha=9517 dec=0
+STD 83 idx=86 len=2964 us=1924384 sha=8752 dec=0
+STD 84 idx=87 len=2964 us=1924363 sha=8752 dec=0
+STD 85 idx=88 len=2964 us=1924305 sha=8752 dec=0
+STD 86 idx=89 len=2964 us=2036512 sha=9262 dec=0
+STD 87 idx=90 len=2964 us=1924404 sha=8752 dec=0
+STD 88 idx=91 len=2964 us=1868313 sha=8497 dec=0
+STD 89 idx=92 len=2964 us=1980372 sha=9007 dec=0
+DHBS end run=1 board=openmote-b set=HSS 2xH10 pairs=90 std_mean_us=1995998 delta_mean_us=977749 std_mean_sha=9077 delta_mean_sha=4446 mismatches=0 stack_free=4688 stack_size=6144
