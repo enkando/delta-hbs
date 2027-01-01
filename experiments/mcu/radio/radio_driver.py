@@ -77,33 +77,41 @@ def main():
     R.cmd(f"F {a.fb} {a.k}")
     N = min(int(a.n), len(be.sigs))
     f = open(a.out, "w", newline=""); w = csv.writer(f)
-    w.writerow(["i", "seq", "c", "len", "std", "frames", "linkok", "linkfail", "tx_ms", "rx", "dec", "verify_us", "rssi", "lqi", "fb", "base_after"])
+    w.writerow(["i", "seq", "c", "len", "std", "frames", "linkok", "linkfail", "tx_ms", "rx", "dec", "verify_us", "rssi", "lqi", "fb", "base_after", "tries", "fbsent"])
     t_start = time.time()
     for i in range(N):
         seq = i & 0xFF
         c = snd.coverage(i)
         p = be.encode(be.parsed(i), c); m = be.msg(i)
         data = bytes([len(m)]) + m + p
-        for k in range(0, len(data), 180):
-            T.cmd("D " + base64.b64encode(data[k:k + 180]).decode())
-        T.send(f"S {seq}")
-        td, got = T.expect(f"TXDONE seq={seq}", 1800)
-        fbs = [l for l in got if l.startswith("FB ")]
-        txi = kv(td) if td else {}
-        rl, got = R.expect(f"RX", a.timeout)
-        while rl and f"seq={seq}" not in rl:                      # stale line from an earlier packet
-            rl, g2 = R.expect("RX", a.timeout); got += g2
-        if rl is None:
-            R.send("Z"); rl, g2 = R.expect("RXLOST", 3)
-        rxi = kv(rl) if rl else {}
+        tries = 0
+        while True:
+            # Session setup, as in the simulations: the first packet (a full signature) is repeated until the
+            # receiver accepts it, and every attempt is counted on air; later packets are sent once.
+            tries += 1
+            for k in range(0, len(data), 180):
+                T.cmd("D " + base64.b64encode(data[k:k + 180]).decode())
+            T.send(f"S {seq}")
+            td, got = T.expect(f"TXDONE seq={seq}", 1800)
+            fbs = [l for l in got if l.startswith("FB ")]
+            txi = kv(td) if td else {}
+            rl, got = R.expect(f"RX", a.timeout)
+            while rl and f"seq={seq}" not in rl:                      # stale line from an earlier packet
+                rl, g2 = R.expect("RX", a.timeout); got += g2
+            if rl is None:
+                R.send("Z"); rl, g2 = R.expect("RXLOST", 3)
+            rxi = kv(rl) if rl else {}
+            if i > 0 or rxi.get("dec") == "0" or tries >= 50:
+                break
         fbs += [l for l in T.lines(0.4) if l.startswith("FB ")]
+        fbsent = [l.split()[1] for l in got + R.lines(0.05) if l.startswith("FBSENT")]   # feedback the receiver sent
         for l in fbs:
             parts = l.split(); kind = "ack" if parts[1] == "A" else "nack"
             snd.on_feedback((kind, int(parts[2]), None, None), i + 1)
         status = "lost" if (rl is None or rl.startswith("RXLOST")) else "ok"
         w.writerow([i, seq, c, len(p), be.fmt.std, txi.get("frames"), txi.get("linkok"), txi.get("linkfail"), txi.get("ms"),
                     status, rxi.get("dec", ""), rxi.get("us", ""), rxi.get("rssi", ""), rxi.get("lqi", ""),
-                    "|".join(x.split()[1] + x.split()[2] for x in fbs), snd.base])
+                    "|".join(x.split()[1] + x.split()[2] for x in fbs), snd.base, tries, "".join(fbsent)])
         f.flush()
     f.close()
     print(f"done {a.set} {a.strat} {a.arg} fb={a.fb} N={N} in {time.time() - t_start:.0f}s")

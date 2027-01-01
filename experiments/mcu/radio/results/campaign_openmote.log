@@ -1,16 +1,161 @@
-07:17:25 openmote-24__XMSS_10__full attempt=0 ok=True 314s done XMSS 10 full - fb=none N=60 in 310s 
-07:17:25 openmote-24__XMSS_10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+08:14:47 openmote-24__XMSS_10__full attempt=0 ok=True 316s done XMSS 10 full - fb=none N=60 in 312s 
+08:14:47 openmote-24__XMSS_10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/socket.py", line 864, in create_connection
     raise exceptions[0]
   File "/usr/lib/python3.13/socket.py", line 849, in create_connection
     sock.connect(sa)
     ~~~~~~~~~~~~^^^^
 ConnectionRefusedError: [Errno 111] Connection refused
-07:22:53 openmote-24__XMSS_10__delta attempt=1 ok=True 323s done XMSS 10 delta - fb=none N=60 in 319s 
-07:22:54 openmote-24__XMSS_10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+08:19:39 openmote-24__XMSS_10__delta attempt=1 ok=True 286s done XMSS 10 delta - fb=none N=60 in 282s 
+08:19:39 openmote-24__XMSS_10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/socket.py", line 864, in create_connection
     raise exceptions[0]
   File "/usr/lib/python3.13/socket.py", line 849, in create_connection
     sock.connect(sa)
     ~~~~~~~~~~~~^^^^
 ConnectionRefusedError: [Errno 111] Connection refused
+08:24:33 openmote-24__XMSS_10__ruler2 attempt=1 ok=True 289s done XMSS 10 ruler 2 fb=none N=60 in 285s 
+08:24:33 openmote-24__XMSS_10__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+08:29:24 openmote-24__XMSS_10__nack attempt=1 ok=True 286s done XMSS 10 nack - fb=nack N=60 in 281s 
+08:29:24 openmote-24__XMSS_10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+08:34:18 openmote-24__XMSS_10__ack attempt=1 ok=True 290s done XMSS 10 ack - fb=ack N=60 in 285s 
+08:34:18 openmote-24__LMS_H10__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+08:38:14 openmote-24__LMS_H10__full attempt=1 ok=True 230s done LMS H10 full - fb=none N=60 in 226s 
+08:38:14 openmote-24__LMS_H10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+08:41:41 openmote-24__LMS_H10__delta attempt=1 ok=True 202s done LMS H10 delta - fb=none N=60 in 198s 
+08:41:41 openmote-24__LMS_H10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+08:45:13 openmote-24__LMS_H10__ruler2 attempt=1 ok=True 206s done LMS H10 ruler 2 fb=none N=60 in 202s 
+08:45:13 openmote-24__LMS_H10__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+08:48:41 openmote-24__LMS_H10__nack attempt=1 ok=True 203s done LMS H10 nack - fb=nack N=60 in 199s 
+08:48:41 openmote-24__LMS_H10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+08:52:11 openmote-24__LMS_H10__ack attempt=1 ok=True 205s done LMS H10 ack - fb=ack N=60 in 200s 
+08:52:11 openmote-24__HSS_2xH10__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+08:59:11 openmote-24__HSS_2xH10__full attempt=1 ok=True 415s done HSS 2xH10 full - fb=none N=60 in 410s 
+08:59:11 openmote-24__HSS_2xH10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:02:43 openmote-24__HSS_2xH10__delta attempt=1 ok=True 206s done HSS 2xH10 delta - fb=none N=60 in 202s 
+09:02:43 openmote-24__HSS_2xH10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:06:13 openmote-24__HSS_2xH10__ruler2 attempt=1 ok=True 205s done HSS 2xH10 ruler 2 fb=none N=60 in 201s 
+09:06:14 openmote-24__HSS_2xH10__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:09:46 openmote-24__HSS_2xH10__nack attempt=1 ok=True 208s done HSS 2xH10 nack - fb=nack N=60 in 203s 
+09:09:46 openmote-24__HSS_2xH10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:13:21 openmote-24__HSS_2xH10__ack attempt=1 ok=True 210s done HSS 2xH10 ack - fb=ack N=60 in 205s 
+09:13:22 openmote-subghz__LMS_H10__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:27:09 openmote-subghz__LMS_H10__full attempt=1 ok=True 823s done LMS H10 full - fb=none N=20 in 817s 
+09:27:09 openmote-subghz__LMS_H10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:38:40 openmote-subghz__LMS_H10__ruler2 attempt=1 ok=True 686s done LMS H10 ruler 2 fb=none N=20 in 680s 
+09:38:40 openmote-subghz__LMS_H10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:50:20 openmote-subghz__LMS_H10__ack attempt=1 ok=True 694s done LMS H10 ack - fb=ack N=20 in 689s 
+09:50:20 openmote-subghz__HSS_2xH10__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+10:17:29 openmote-subghz__HSS_2xH10__full attempt=1 ok=True 1625s done HSS 2xH10 full - fb=none N=20 in 1619s 
+10:17:30 openmote-subghz__HSS_2xH10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+10:29:45 openmote-subghz__HSS_2xH10__ruler2 attempt=1 ok=True 730s done HSS 2xH10 ruler 2 fb=none N=20 in 725s 
+10:29:45 openmote-subghz__HSS_2xH10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+10:42:03 openmote-subghz__HSS_2xH10__ack attempt=1 ok=True 733s done HSS 2xH10 ack - fb=ack N=20 in 728s 

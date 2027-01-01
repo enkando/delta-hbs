@@ -4,7 +4,7 @@ import csv, os, statistics as st
 OUT = os.environ.get("DHBS_TABLES", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tables"))
 os.makedirs(OUT, exist_ok=True)
 BOARDS = [("iotlab-m3", "IoT-LAB M3", "STM32F103, Cortex-M3", 72, "802.15.4 (AT86RF231)"),
-          ("openmote-b", "OpenMote-B", "CC2538, Cortex-M3", 32, "802.15.4, sub-GHz (AT86RF215)"),
+          ("openmote-b", "OpenMote-B", "CC2538, Cortex-M3", 32, "802.15.4 (CC2538), sub-GHz (AT86RF215)"),
           ("samr34-xpro", "SAMR34 Xplained", "SAMR34, Cortex-M0+", 48, "LoRa (SX1276)"),
           ("nucleo-wl55jc", "Nucleo-WL55JC", "STM32WL55, Cortex-M4", 48, "LoRa (SX126x)"),
           ("dwm1001", "DWM1001", "nRF52832, Cortex-M4F", 64, "BLE PHY, UWB (DW1000)"),
@@ -48,7 +48,8 @@ open(os.path.join(OUT, "hw_sets.tex"), "w").write("".join(out))
 print(open(os.path.join(OUT, "hw_boards.tex")).read()); print(open(os.path.join(OUT, "hw_sets.tex")).read())
 # numbers quoted in the text
 mcu = [r for r in rows if r["board"] not in ("a8", "rpi3")]
-per = [float(r["us_per_block"]) for r in mcu]
+per = [st.mean(float(r["us_per_block"]) for r in mcu if r["board"] == b) for b, *_ in BOARDS
+       if b not in ("a8", "rpi3") and any(r["board"] == b for r in mcu)]      # per-board means, as in hw_boards.tex
 wl = by[("nucleo-wl55jc", "XMSSMT 60/12")]
 stack = max(int(r["stack_used_B"] or 0) for r in mcu)
 F = {"hwpairs": f"{sum(int(r['pairs']) for r in rows):,}".replace(",", "{,}"),
@@ -58,6 +59,7 @@ F = {"hwpairs": f"{sum(int(r['pairs']) for r in rows):,}".replace(",", "{,}"),
      "hwwlstd": f"{float(wl['std_ms']) / 1000:.1f}", "hwwldelta": f"{float(wl['delta_ms']) / 1000:.2f}",
      "hwwlspeed": f"{float(wl['speedup']):.1f}",
      "hwspeedmax": f"{max(float(r['speedup']) for r in mcu):.0f}",
-     "hwram": f"{(max(int(r['state_B']) for r in mcu) + stack) / 1024:.1f}"}
+     "hwram": f"{(max(int(r['state_B']) for r in mcu) + stack) / 1024:.1f}",
+     "hwstatemax": f"{max(int(r['state_B']) for r in mcu) / 1024:.1f}"}
 open(os.path.join(OUT, "hw_facts.tex"), "w").write("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in F.items()))
 print(F)

@@ -9,8 +9,9 @@ STRATS = [("full", "-", "none", 1), ("delta", "-", "none", 1), ("ruler", "2", "n
 STR3 = [("full", "-", "none", 1), ("ruler", "2", "none", 1), ("ack", "-", "ack", 4)]
 PROFILES = {   # radio label, sets, strategies, signatures per job, driver options
     "m3-802154":      ("802.15.4 2.4 GHz (AT86RF231)", S24, STRATS, 60, []),
+    "m3-lossy":       ("802.15.4 2.4 GHz (AT86RF231), 12 m, -3 dBm, channel 20", ["XMSS 10", "XMSSMT 20/2", "LMS H10"], STRATS, 60, ["--chan", "20", "--power", "-3", "--timeout", "5"]),
     "openmote-24":    ("802.15.4 2.4 GHz (CC2538)", ["XMSS 10", "LMS H10", "HSS 2xH10"], STRATS, 60, ["--netif", "0", "--bitrate", "250000"]),
-    "openmote-subghz":("802.15.4 sub-GHz (AT86RF215)", ["LMS H10", "HSS 2xH10"], STR3, 20, ["--netif", "1", "--duty", "10", "--bitrate", "50000"]),
+    "openmote-subghz":("802.15.4 sub-GHz (AT86RF215)", ["LMS H10", "HSS 2xH10"], STR3, 20, ["--netif", "1", "--chan", "0", "--duty", "10", "--bitrate", "50000"]),
     "dwm1001-ble":    ("BLE 1M PHY (nRF52832)", S24, STRATS, 60, ["--bitrate", "1000000"]),
     "wl55-lora":      ("LoRa SF7/125 kHz, 869.525 MHz, 10% duty cycle (SX126x)", ["LMS H10", "HSS 2xH10"], STR3, 20, ["--freq", "869525000", "--duty", "100", "--timeout", "60"]),
 }

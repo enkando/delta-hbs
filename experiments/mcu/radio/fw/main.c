@@ -87,8 +87,12 @@ static int send_frame(const uint8_t *data, size_t len) {
   return st;
 }
 
+#ifndef FB_GUARD_MS
+#define FB_GUARD_MS 50                      /* the sender needs a moment after its last frame to return to receive */
+#endif
 static void feedback(char kind) {
   if (!R.valid) return;
+  ztimer_sleep(ZTIMER_MSEC, FB_GUARD_MS);
   uint8_t f[12] = {(uint8_t)kind, (uint8_t)cur_seq, 0, 1};
   for (int k = 0; k < 8; k++) f[4 + k] = (uint8_t)(R.b >> (56 - 8 * k));
   int st = send_frame(f, sizeof f);

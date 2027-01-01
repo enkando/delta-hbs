@@ -179,9 +179,12 @@ mx = max(abs(float(A[f"{a} {p}"][k]["verified_pct"]) - float(A[f"{a} latest"][k]
          for k in PAPER for a in ("off-path, no tags,", "off-path, tags,", "on-path, no tags,", "on-path, tags,") for p in ("max",))
 pv = [float(A[c][k]["verified_pct"]) for c in ("poison 5%", "poison 20%") for k in PAPER]
 pc = max(abs(rel(A[c][k]) - rel(A["poison 0%"][k])) for c in ("poison 5%", "poison 20%") for k in PAPER)
+nk_v, nk_k = max((rel(A["off-path NACK, no tags, latest"][k]) / rel(A["no attack"][k]), k) for k in PAPER)   # forged NACKs
 write("attack_facts.tex", [f"\\newcommand{{\\policydiff}}{{{mx:.1f}}}",
                            f"\\newcommand{{\\poisonverlo}}{{{min(pv):.1f}}}\\newcommand{{\\poisonverhi}}{{{max(pv):.1f}}}",
                            f"\\newcommand{{\\poisoncost}}{{{pc:.1f}}}",
+                           f"\\newcommand{{\\nackinflate}}{{{100 * (nk_v - 1):.0f}}}",
+                           f"\\newcommand{{\\nackinflateset}}{{{D.FORMATS[nk_k].label}}}",
                            f"\\newcommand{{\\fbrejected}}{{{num(int(A['off-path, tags, latest']['XMSS 10']['fb_rejected']))}}}",
                            f"\\newcommand{{\\forgedpackets}}{{{num(sum(int(A[c][k]['poison']) for c in ('poison 5%', 'poison 20%') for k in PAPER))}}}"])
 
@@ -191,9 +194,13 @@ for r in rows("results_model.csv"):
     L.append(f"{SHORT[r['scheme']]} & {num(int(r['std']))} & " + " & ".join(num(int(r[f'g{g}'])) for g in (1, 2, 4, 16, 64, 256)) + " \\\\")
 write("model.tex", L)
 V = rows("results_model_validation.csv")
+Mo = {r["scheme"]: r for r in rows("results_model.csv")}
 write("model_facts.tex", [f"\\newcommand{{\\modelcells}}{{{len(V)}}}",
                           f"\\newcommand{{\\modelmaxerr}}{{{100 * max(float(v['rel_error']) for v in V):.2f}}}",
-                          f"\\newcommand{{\\modelmederr}}{{{100 * sorted(float(v['rel_error']) for v in V)[len(V) // 2]:.2f}}}"])
+                          f"\\newcommand{{\\modelmederr}}{{{100 * sorted(float(v['rel_error']) for v in V)[len(V) // 2]:.2f}}}",
+                          # growth of the expected packet from g=1 to g=16, quoted in the text
+                          *(f"\\newcommand{{\\model{t}}}{{{100 * (int(Mo[k]['g16']) / int(Mo[k]['g1']) - 1):.0f}}}"
+                            for t, k in (("xmss", "XMSS 10"), ("mt", "XMSSMT 60/12"), ("lms", "LMS H10"), ("hss", "HSS 4xH15 n24")))])
 
 # ---- several receivers (exp_multi.py) ---------------------------------------------------------
 M = defaultdict(dict)
@@ -249,6 +256,44 @@ for v, lab in order:
         [cw(v, s, "LoRaWAN", "0.01", "3") for s in ("full", "ack 4")] + [cw(v, s, "UDP/IPv6", "0.01", "0") for s in ("full", "ack 4")]
     L.append(lab + " & " + " & ".join(c) + " \\\\")
 write("wire.tex", L)
-for n in ("multi.tex", "multi_facts.tex", "model.tex", "model_facts.tex", "sizes.tex", "real.tex", "real_facts.tex", "grid.tex", "grid_facts.tex", "attacks.tex", "attack_facts.tex", "lora.tex", "wire.tex"):
+# ---- numbers quoted in the text ----------------------------------------------------------------
+# OTS verifications per accepted signature, as in real.tex: compact with ACK/4 and pool with the ruler
+def ots_per(r):
+    return int(r["ots"]) / max(1, int(r["verified"]) + int(r["tampered"]))
+oc = [ots_per(g[(k, "ACK/4", "compact")]) for k in REAL]
+op = [ots_per(r) for r in R if r["receiver"] == "pool" and r["session"] != "ACK/4"]
+# channel that changes over time (exp_sym.py adaptive), compact receiver
+Ad = [r for r in rows("results_adaptive.csv") if r["receiver"] == "compact"]
+def arange(st):
+    v = [float(r["verified_pct"]) for r in Ad if r["strategy"] == st]
+    return min(v), max(v)
+def aexcess(st):
+    nk = {r["scheme"]: rel(r) for r in Ad if r["strategy"] == "NACK"}
+    return max(rel(r) - nk[r["scheme"]] for r in Ad if r["strategy"] == st)
+w4, ad = arange("window 4"), arange("adaptive")
+# LoRa time on air (lora_airtime.py), XMSS^MT 60/12
+Lr = {(r["scheme"], r["dr"]): r for r in rows("results_lora.csv")}
+lr7, lr12 = Lr[("XMSSMT 60/12", "SF7")], Lr[("XMSSMT 60/12", "SF12")]
+# fragmentation (resync_arq_sim.py): the 128-frame signature without retransmission
+Wf = [r for r in Aw if r["variant"] == "XMSS^MT 60/12 n32" and r["profile"] == "LoRaWAN" and r["frame_loss"] == "0.01" and r["retries"] == "0"]
+wfull = next(r for r in Wf if r["scheme"] == "full"); wack = next(r for r in Wf if r["scheme"] == "ack 4")
+write("text_facts.tex", [
+    f"\\newcommand{{\\otscmin}}{{{min(oc):.2f}}}", f"\\newcommand{{\\otscmax}}{{{max(oc):.2f}}}",
+    f"\\newcommand{{\\otspmin}}{{{min(op):.2f}}}", f"\\newcommand{{\\otspmax}}{{{max(op):.2f}}}",
+    f"\\newcommand{{\\adwfourlo}}{{{w4[0]:.1f}}}", f"\\newcommand{{\\adwfourhi}}{{{w4[1]:.1f}}}",
+    f"\\newcommand{{\\adwsixteen}}{{{aexcess('window 16'):.0f}}}",
+    f"\\newcommand{{\\adlo}}{{{ad[0]:.1f}}}", f"\\newcommand{{\\adhi}}{{{ad[1]:.1f}}}",
+    f"\\newcommand{{\\adexcess}}{{{aexcess('adaptive'):.1f}}}",
+    f"\\newcommand{{\\wirever}}{{{float(wfull['verified_pct']):.1f}}}",
+    f"\\newcommand{{\\wirefull}}{{{num(float(wfull['air_bytes_per_verified']))}}}",
+    f"\\newcommand{{\\wireack}}{{{num(float(wack['air_bytes_per_verified']))}}}",
+    f"\\newcommand{{\\lorastdmin}}{{{float(lr7['std_interval_s']) / 60:.0f}}}",
+    f"\\newcommand{{\\loradeltamin}}{{{float(lr7['delta_interval_s']) / 60:.1f}}}",
+    f"\\newcommand{{\\lorastdframes}}{{{int(lr12['std_frames'])}}}",
+    f"\\newcommand{{\\lorastdair}}{{{float(lr12['std_air_s']) / 60:.0f}}}",
+    f"\\newcommand{{\\loradeltaframes}}{{{float(lr12['delta_frames']):.0f}}}",
+    f"\\newcommand{{\\loradeltaair}}{{{float(lr12['delta_air_s']) / 60:.1f}}}"])
+
+for n in ("multi.tex", "multi_facts.tex", "model.tex", "model_facts.tex", "sizes.tex", "real.tex", "real_facts.tex", "grid.tex", "grid_facts.tex", "attacks.tex", "attack_facts.tex", "lora.tex", "wire.tex", "text_facts.tex"):
     print("==", n)
     print(open(OUT + n, encoding="utf8").read())

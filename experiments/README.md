@@ -79,7 +79,17 @@ python3 dhbs/radio/campaign.py m3-802154 m3-4 m3-5          # profiles: see camp
 python mcu/radio/parse_radio.py mcu/radio/results            # results_radio.csv, tables/radio*.tex
 ```
 
+Each session signs 60 consecutive indices (20 over 868 MHz and LoRa, where duty-cycle limits apply)
+with one strategy; the sender repeats the first packet of a session, a full signature, until the receiver
+accepts it, and every attempt is counted on air. Profile `m3-lossy` uses two M3 nodes 12 m apart at
+-3 dBm on channel 20, to obtain real losses.
+
 Raw per-packet CSVs and campaign logs of the final run: `mcu/radio/results/`.
+
+* `mcu/radio/results_replaced/`: sessions run before the sender repeated the first packet, in which
+  that packet was lost; they were run again under the rule above, and the reruns are in `results/`.
+* `mcu/radio/results/repeat/`: one extra run of the lossy LMS NACK session, in whose original run no
+  NACK reached the sender. The paper's table reports the original; the text reports both.
 
 ## Notes
 

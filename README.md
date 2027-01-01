@@ -109,7 +109,9 @@ DHBS_MAXHP = 10      # largest layer height
 ```
 
 [`experiments/mcu/radio/fw`](experiments/mcu/radio/fw) is a complete example: it sends and receives
-Delta-HBS packets over IEEE 802.15.4, BLE, sub-GHz and LoRa radios with ACK / NACK feedback.
+Delta-HBS packets over IEEE 802.15.4, BLE, sub-GHz and LoRa radios with ACK / NACK feedback. To keep
+the radio sessions of the paper simple, its feedback frames carry no tag; an application should send
+the tagged frames of `dhbs_rx_feedback()`.
 
 ## Protocol
 

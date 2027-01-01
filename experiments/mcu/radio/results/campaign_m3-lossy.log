@@ -1,0 +1,113 @@
+09:04:39 m3-lossy__XMSS_10__full attempt=0 ok=True 341s done XMSS 10 full - fb=none N=60 in 335s 
+09:04:39 m3-lossy__XMSS_10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:09:22 m3-lossy__XMSS_10__delta attempt=1 ok=True 278s done XMSS 10 delta - fb=none N=60 in 273s 
+09:09:22 m3-lossy__XMSS_10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:14:16 m3-lossy__XMSS_10__ruler2 attempt=1 ok=True 289s done XMSS 10 ruler 2 fb=none N=60 in 283s 
+09:14:16 m3-lossy__XMSS_10__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:19:33 m3-lossy__XMSS_10__nack attempt=1 ok=True 312s done XMSS 10 nack - fb=nack N=60 in 306s 
+09:19:33 m3-lossy__XMSS_10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:24:33 m3-lossy__XMSS_10__ack attempt=1 ok=True 295s done XMSS 10 ack - fb=ack N=60 in 289s 
+09:24:33 m3-lossy__XMSSMT_20-2__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:33:57 m3-lossy__XMSSMT_20-2__full attempt=1 ok=True 560s done XMSSMT 20/2 full - fb=none N=60 in 554s 
+09:33:57 m3-lossy__XMSSMT_20-2__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:39:10 m3-lossy__XMSSMT_20-2__delta attempt=1 ok=True 307s done XMSSMT 20/2 delta - fb=none N=60 in 302s 
+09:39:10 m3-lossy__XMSSMT_20-2__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:43:50 m3-lossy__XMSSMT_20-2__ruler2 attempt=1 ok=True 275s done XMSSMT 20/2 ruler 2 fb=none N=60 in 270s 
+09:43:50 m3-lossy__XMSSMT_20-2__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:49:46 m3-lossy__XMSSMT_20-2__nack attempt=1 ok=True 351s done XMSSMT 20/2 nack - fb=nack N=60 in 345s 
+09:49:46 m3-lossy__XMSSMT_20-2__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:55:08 m3-lossy__XMSSMT_20-2__ack attempt=1 ok=True 318s done XMSSMT 20/2 ack - fb=ack N=60 in 312s 
+09:55:09 m3-lossy__LMS_H10__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+09:59:16 m3-lossy__LMS_H10__full attempt=1 ok=True 242s done LMS H10 full - fb=none N=60 in 237s 
+09:59:16 m3-lossy__LMS_H10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+10:02:43 m3-lossy__LMS_H10__delta attempt=1 ok=True 202s done LMS H10 delta - fb=none N=60 in 197s 
+10:02:43 m3-lossy__LMS_H10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+10:06:42 m3-lossy__LMS_H10__ruler2 attempt=1 ok=True 234s done LMS H10 ruler 2 fb=none N=60 in 229s 
+10:06:42 m3-lossy__LMS_H10__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+10:10:01 m3-lossy__LMS_H10__nack attempt=1 ok=True 194s done LMS H10 nack - fb=nack N=60 in 189s 
+10:10:01 m3-lossy__LMS_H10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+10:13:42 m3-lossy__LMS_H10__ack attempt=1 ok=True 216s done LMS H10 ack - fb=ack N=60 in 210s 
