@@ -1,0 +1,6 @@
+[submodule "third_party/xmss-reference"]
+	path = third_party/xmss-reference
+	url = https://github.com/antonioatra/xmss-reference.git
+[submodule "third_party/hash-sigs"]
+	path = third_party/hash-sigs
+	url = https://github.com/cisco/hash-sigs.git
