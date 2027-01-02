@@ -1,0 +1,7 @@
+1798819569.941491 EN begin board=iotlab-m3 set=XMSSMT 60/12 init=0 k=11 rounds=5
+1798819629.091576 EN round=0 std_us=47012347 delta_us=3866078 k=11 bad=0
+1798819688.233075 EN round=1 std_us=47012345 delta_us=3866079 k=11 bad=0
+1798819747.378654 EN round=2 std_us=47012345 delta_us=3866079 k=11 bad=0
+1798819806.524241 EN round=3 std_us=47012345 delta_us=3866080 k=11 bad=0
+1798819865.685701 EN round=4 std_us=47012345 delta_us=3866080 k=11 bad=0
+1798819867.685462 EN end board=iotlab-m3 set=XMSSMT 60/12

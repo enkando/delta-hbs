@@ -1,0 +1,7 @@
+1798819898.660165 EN begin board=iotlab-m3 set=LMS H10 init=0 k=20 rounds=5
+1798819919.249166 EN round=0 std_us=8065677 delta_us=8065494 k=20 bad=0
+1798819939.843577 EN round=1 std_us=8065676 delta_us=8065495 k=20 bad=0
+1798819960.428699 EN round=2 std_us=8065677 delta_us=8065495 k=20 bad=0
+1798819981.019586 EN round=3 std_us=8065679 delta_us=8065500 k=20 bad=0
+1798820001.608136 EN round=4 std_us=8065679 delta_us=8065495 k=20 bad=0
+1798820003.623773 EN end board=iotlab-m3 set=LMS H10

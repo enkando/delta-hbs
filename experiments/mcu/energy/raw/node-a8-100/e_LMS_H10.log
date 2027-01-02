@@ -1,0 +1,7 @@
+1798821958.968439766 EN begin board=linux-armv7l set=LMS H10 init=0 k=20 m=10 rounds=5
+1798821969.911991595 EN round=0 std_us=3453970 delta_us=3469965 k=200 bad=0
+1798821980.848581415 EN round=1 std_us=3458852 delta_us=3455332 k=200 bad=0
+1798821991.780314191 EN round=2 std_us=3454864 delta_us=3455123 k=200 bad=0
+1798822002.720754753 EN round=3 std_us=3459281 delta_us=3459332 k=200 bad=0
+1798822013.663581155 EN round=4 std_us=3461510 delta_us=3459215 k=200 bad=0
+1798822015.664938404 EN end board=linux-armv7l set=LMS H10

@@ -1,0 +1,108 @@
+{
+    "consumption": {
+        "average": 4,
+        "current": true,
+        "period": 588,
+        "power": true,
+        "voltage": true
+    },
+    "nodearch": "a8",
+    "power": "dc",
+    "profilename": "dhbs_a8"
+}
+{
+    "consumption": {
+        "average": 4,
+        "current": true,
+        "period": 588,
+        "power": true,
+        "voltage": true
+    },
+    "nodearch": "m3",
+    "power": "dc",
+    "profilename": "dhbs_m3"
+}
+2027-01-01T15:54:54Z id=468297
+Waiting that experiment 468297 gets in state Running
+"Running"
+a8=node-a8-100 rpi3=node-rpi3-1 m3=m3-100.grenoble.iot-lab.info
+15:57:10 node-rpi3-1 XMSS_10 rc=0
+15:57:10 node-rpi3-1 XMSSMT_20_2 rc=0
+15:57:10 node-rpi3-1 XMSSMT_40_4 rc=0
+15:57:11 node-rpi3-1 XMSSMT_60_12 rc=0
+15:57:11 node-rpi3-1 LMS_H10 rc=0
+15:57:11 node-rpi3-1 HSS_2xH10 rc=0
+15:57:12 node-rpi3-1 HSS_4xH5 rc=0
+15:57:14 node-a8-100 XMSS_10 rc=0
+15:57:14 node-a8-100 XMSSMT_20_2 rc=0
+15:57:15 node-a8-100 XMSSMT_40_4 rc=0
+15:57:15 node-a8-100 XMSSMT_60_12 rc=0
+15:57:15 node-a8-100 LMS_H10 rc=0
+15:57:16 node-a8-100 HSS_2xH10 rc=0
+15:57:16 node-a8-100 HSS_4xH5 rc=0
+15:57:17 node-a8-100 energy XMSS_10
+15:57:17 node-a8-100 energy XMSSMT_20_2
+15:57:18 node-a8-100 energy XMSSMT_40_4
+15:57:18 node-a8-100 energy XMSSMT_60_12
+15:57:18 node-a8-100 energy LMS_H10
+15:57:19 node-a8-100 energy HSS_2xH10
+15:57:19 node-a8-100 energy HSS_4xH5
+16:57:35 flash iotlab-m3_energy_XMSS_10: ok
+16:59:10   complete
+16:59:38 flash iotlab-m3_energy_XMSSMT_20_2: ok
+16:00:15 node-rpi3-1 XMSS_10 rc=0
+16:00:19 node-a8-100 XMSS_10 rc=0
+16:00:35 node-rpi3-1 XMSSMT_20_2 rc=0
+16:00:38 node-a8-100 XMSSMT_20_2 rc=0
+16:00:54 node-rpi3-1 XMSSMT_40_4 rc=0
+16:00:57 node-a8-100 XMSSMT_40_4 rc=0
+16:01:15 node-rpi3-1 XMSSMT_60_12 rc=0
+16:01:17 node-a8-100 XMSSMT_60_12 rc=0
+17:01:49   complete
+16:01:51 node-rpi3-1 LMS_H10 rc=0
+16:01:52 node-a8-100 LMS_H10 rc=0
+17:02:18 flash iotlab-m3_energy_XMSSMT_40_4: ok
+16:02:30 node-rpi3-1 HSS_2xH10 rc=0
+16:02:30 node-a8-100 HSS_2xH10 rc=0
+16:03:10 node-a8-100 HSS_4xH5 rc=0
+16:03:11 node-rpi3-1 HSS_4xH5 rc=0
+16:03:36 node-a8-100 energy XMSS_10
+16:04:03 node-a8-100 energy XMSSMT_20_2
+16:04:33 node-a8-100 energy XMSSMT_40_4
+16:05:16 node-a8-100 energy XMSSMT_60_12
+17:05:41   complete
+16:05:42 node-a8-100 energy LMS_H10
+17:06:07 flash iotlab-m3_energy_XMSSMT_60_12: ok
+16:06:10 node-a8-100 energy HSS_2xH10
+16:06:41 node-a8-100 energy HSS_4xH5
+2027-01-01T16:06:41Z linux rerun done
+17:11:07   complete
+17:11:36 flash iotlab-m3_energy_LMS_H10: ok
+17:13:23   complete
+17:13:51 flash iotlab-m3_energy_HSS_2xH10: ok
+17:16:18   complete
+17:16:46 flash iotlab-m3_energy_HSS_4xH5: ok
+17:20:37   complete
+2027-01-01T16:35:20Z linux run, binaries: 80b85d750e59
+16:35:44 node-rpi3-1 XMSS_10 rc=0
+16:35:47 node-a8-100 XMSS_10 rc=0
+16:36:03 node-rpi3-1 XMSSMT_20_2 rc=0
+16:36:07 node-a8-100 XMSSMT_20_2 rc=0
+16:36:22 node-rpi3-1 XMSSMT_40_4 rc=0
+16:36:25 node-a8-100 XMSSMT_40_4 rc=0
+16:36:43 node-rpi3-1 XMSSMT_60_12 rc=0
+16:36:46 node-a8-100 XMSSMT_60_12 rc=0
+16:37:18 node-rpi3-1 LMS_H10 rc=0
+16:37:20 node-a8-100 LMS_H10 rc=0
+16:37:57 node-rpi3-1 HSS_2xH10 rc=0
+16:37:59 node-a8-100 HSS_2xH10 rc=0
+16:38:38 node-rpi3-1 HSS_4xH5 rc=0
+16:38:39 node-a8-100 HSS_4xH5 rc=0
+16:39:31 node-a8-100 energy XMSS_10
+16:40:38 node-a8-100 energy XMSSMT_20_2
+16:42:16 node-a8-100 energy XMSSMT_40_4
+16:45:58 node-a8-100 energy XMSSMT_60_12
+16:46:55 node-a8-100 energy LMS_H10
+16:48:09 node-a8-100 energy HSS_2xH10
+16:49:57 node-a8-100 energy HSS_4xH5
+2027-01-01T16:49:57Z linux run done

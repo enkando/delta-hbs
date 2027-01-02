@@ -3,7 +3,8 @@
       one receiver; decision checked against the reference decision.
    2) Standard: every accepted stream signature (after the first) is verified again as a full packet
       (c = H) from an empty state: the standard verification of the same signature.
-   For each verification: index, time (us) and SHA-256 compression-function calls. */
+   For each verification: index, time (us) and SHA-256 compression-function calls.
+   With -DDHBS_ENERGY the image instead runs the energy benchmark (the first main() below). */
 #include <stdio.h>
 #include <string.h>
 #include "ztimer.h"
@@ -20,6 +21,37 @@ static int timed(const dv_pkt *q, uint32_t *us, uint32_t *sh) {
   int d = dhbs_receive(&R, q->p, q->len, q->m, q->mlen);
   *us = ztimer_now(ZTIMER_USEC) - t0; *sh = dhbs_sha_blocks - b0; return d;
 }
+#ifdef DHBS_ENERGY
+/* Energy benchmark for the IoT-LAB consumption monitor: rounds of
+     idle 2 s | K standard verifications | one full packet that sets the receiver's base | idle 2 s | the K Delta-HBS
+     packets of the same signatures
+   The idle gaps separate the phases in the power trace; each round prints the duration of both phases. */
+#define EN_K 20
+#define EN_R 5
+static const dv_pkt *ens[EN_K], *end_[EN_K];
+int main(void) {
+  ztimer_sleep(ZTIMER_MSEC, 3000);
+  int e = setup(); unsigned K = 0;
+  for (unsigned k = 1; k < dv_nstream && K < EN_K; k++) {   /* first K accepted stream packets and their standard form */
+    if (dv_stream[k].exp != 0) continue;
+    for (unsigned j = 0; j < dv_nstd; j++) if (dv_std[j].idx == dv_stream[k].idx) { ens[K] = &dv_std[j]; end_[K] = &dv_stream[k]; K++; break; }
+  }
+  printf("EN begin board=%s set=%s init=%d k=%u rounds=%u\n", RIOT_BOARD, dv_set, e, K, EN_R);
+  for (unsigned r = 0; !e && r < EN_R; r++) {
+    unsigned bad = 0; uint32_t us, sh, ustd = 0, udel = 0;
+    ztimer_sleep(ZTIMER_MSEC, 2000);
+    for (unsigned j = 0; j < K; j++) { dhbs_rx_init(&R, &P); bad += timed(ens[j], &us, &sh) != 0; ustd += us; }
+    dhbs_rx_init(&R, &P); bad += timed(&dv_stream[0], &us, &sh) != 0;
+    ztimer_sleep(ZTIMER_MSEC, 2000);
+    for (unsigned j = 0; j < K; j++) { bad += timed(end_[j], &us, &sh) != 0; udel += us; }
+    printf("EN round=%u std_us=%lu delta_us=%lu k=%u bad=%u\n", r, (unsigned long)ustd, (unsigned long)udel, K, bad);
+  }
+  ztimer_sleep(ZTIMER_MSEC, 2000);
+  printf("EN end board=%s set=%s\n", RIOT_BOARD, dv_set);
+  for (;;) ztimer_sleep(ZTIMER_MSEC, 60000);
+  return 0;
+}
+#else
 int main(void) {
   ztimer_sleep(ZTIMER_MSEC, 2000);
   for (unsigned run = 0;; run++) {
@@ -54,3 +86,4 @@ int main(void) {
   }
   return 0;
 }
+#endif

@@ -14,6 +14,11 @@ SETS = ["XMSS 10", "XMSSMT 20/2", "XMSSMT 40/4", "XMSSMT 60/12", "LMS H10", "HSS
 NAME = {"XMSS 10": "XMSS 10", "XMSSMT 20/2": "\\XMT{} 20/2", "XMSSMT 40/4": "\\XMT{} 40/4", "XMSSMT 60/12": "\\XMT{} 60/12",
         "LMS H10": "LMS H10", "HSS 2xH10": "HSS 2$\\times$H10", "HSS 4xH5": "HSS 4$\\times$H5"}
 rows = list(csv.DictReader(open("results_bench_summary.csv")))
+# energy per verification (energy/parse_energy.py): standard / Delta-HBS on the two monitored platforms
+EN = {(r["board"], r["set"]): r for r in csv.DictReader(open(os.path.join("energy", "results_energy.csv")))}
+missing = [(b, s) for b in ("iotlab-m3", "a8") for s in ["XMSS 10", "XMSSMT 20/2", "XMSSMT 40/4", "XMSSMT 60/12", "LMS H10", "HSS 2xH10", "HSS 4xH5"] if (b, s) not in EN]
+if missing:
+    raise SystemExit(f"missing energy results: {missing}")
 by = {(r["board"], r["set"]): r for r in rows}
 def fmt_ms(v):
     v = float(v); return f"{v:,.0f}" if v >= 100 else f"{v:.1f}"
@@ -43,7 +48,8 @@ for s in SETS:
         tail = f"{int(anyr['std_sha']):,} / {int(anyr['delta_sha']):,} & {min(sp):.2f}--{max(sp):.2f} & {int(anyr['state_B']):,}"
     else:
         tail = "-- & -- & --"
-    out.append(f"{NAME[s]} & " + " & ".join(cells) + f" & {tail} \\\\\n")
+    en = " & ".join(f"{fmt_ms(EN[(b, s)]['energy_std_mJ'])} / {fmt_ms(EN[(b, s)]['energy_delta_mJ'])}" for b in ("iotlab-m3", "a8"))
+    out.append(f"{NAME[s]} & " + " & ".join(cells) + f" & {tail} & {en} \\\\\n")
 open(os.path.join(OUT, "hw_sets.tex"), "w").write("".join(out))
 print(open(os.path.join(OUT, "hw_boards.tex")).read()); print(open(os.path.join(OUT, "hw_sets.tex")).read())
 # numbers quoted in the text

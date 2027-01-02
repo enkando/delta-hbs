@@ -1,0 +1,7 @@
+1798821572.064767127 EN begin board=linux-armv7l set=XMSSMT 20/2 init=0 k=20 m=10 rounds=5
+1798821585.040604072 EN round=0 std_us=5918315 delta_us=3021741 k=200 bad=0
+1798821598.014402663 EN round=1 std_us=5917370 delta_us=3026033 k=200 bad=0
+1798821610.992391334 EN round=2 std_us=5911949 delta_us=3031428 k=200 bad=0
+1798821623.961152876 EN round=3 std_us=5917492 delta_us=3020211 k=200 bad=0
+1798821636.933607750 EN round=4 std_us=5914643 delta_us=3024663 k=200 bad=0
+1798821638.934526915 EN end board=linux-armv7l set=XMSSMT 20/2

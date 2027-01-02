@@ -1,0 +1,7 @@
+1798821519.615901063 EN begin board=linux-armv7l set=XMSS 10 init=0 k=20 m=10 rounds=5
+1798821529.615604393 EN round=0 std_us=2991442 delta_us=2991020 k=200 bad=0
+1798821539.615946687 EN round=1 std_us=2992628 delta_us=2990274 k=200 bad=0
+1798821549.640407271 EN round=2 std_us=2989230 delta_us=3004993 k=200 bad=0
+1798821559.624362558 EN round=3 std_us=2989727 delta_us=2989753 k=200 bad=0
+1798821569.620743488 EN round=4 std_us=2989139 delta_us=2990196 k=200 bad=0
+1798821571.622031749 EN end board=linux-armv7l set=XMSS 10

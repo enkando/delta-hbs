@@ -1,0 +1,7 @@
+1798822016.119709958 EN begin board=linux-armv7l set=HSS 2xH10 init=0 k=20 m=10 rounds=5
+1798822030.421601081 EN round=0 std_us=6894708 delta_us=3370956 k=200 bad=0
+1798822044.714077893 EN round=1 std_us=6899975 delta_us=3355766 k=200 bad=0
+1798822059.004440782 EN round=2 std_us=6894104 delta_us=3357896 k=200 bad=0
+1798822073.302340547 EN round=3 std_us=6904709 delta_us=3359176 k=200 bad=0
+1798822087.593794185 EN round=4 std_us=6899873 delta_us=3355358 k=200 bad=0
+1798822089.595073786 EN end board=linux-armv7l set=HSS 2xH10

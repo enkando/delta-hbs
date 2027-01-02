@@ -11,5 +11,8 @@ QUIET ?= 1
 WERROR ?= 0
 CFLAGS += -I$(CURDIR)
 CFLAGS += -DTHREAD_STACKSIZE_MAIN=6144 -Wno-error
+ifeq ($(ENERGY),1)
+  CFLAGS += -DDHBS_ENERGY
+endif
 SRC = main.c vectors_$(SET).c
 include $(RIOTBASE)/Makefile.include

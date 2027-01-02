@@ -1,0 +1,7 @@
+1798820033.995597 EN begin board=iotlab-m3 set=HSS 2xH10 init=0 k=20 rounds=5
+1798820062.438552 EN round=0 std_us=15918368 delta_us=7745358 k=20 bad=0
+1798820090.867523 EN round=1 std_us=15918368 delta_us=7745363 k=20 bad=0
+1798820119.312442 EN round=2 std_us=15918364 delta_us=7745360 k=20 bad=0
+1798820147.743572 EN round=3 std_us=15918370 delta_us=7745356 k=20 bad=0
+1798820176.186297 EN round=4 std_us=15918371 delta_us=7745356 k=20 bad=0
+1798820178.187608 EN end board=iotlab-m3 set=HSS 2xH10
