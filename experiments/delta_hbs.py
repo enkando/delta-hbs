@@ -664,6 +664,10 @@ class Pool:
                 if be.has_ctx and pub is not None:
                     local[("I", l - 1, gp)] = be.pub_ctx(pub)
         ver, cand, used = self.ver, self.cand, set()
+        if be.has_ctx:   # a tree keeps the identifier it was verified with (Theorem 2): a packet may not replace it
+            for k, v in local.items():
+                if k[0] == "I" and k in ver and ver[k] != v:
+                    return "reject", None, used
         budget = [self.budget]
 
         def get(key):
@@ -812,6 +816,13 @@ class Pool:
                 sh = (l + 1) * hp
                 if t == v >> sh or ((t + 1) << sh) - 1 >= lo_keep:
                     keep[k] = val
+        if be.has_ctx:   # the identifier of a tree stays while any of its nodes stays
+            for k in list(keep):
+                if k[0] == "n":
+                    _, l, j, K = k
+                    ik = ("I", l, K >> (hp - j))
+                    if ik in self.ver:
+                        keep[ik] = self.ver[ik]
         self.ver = keep
 
     def _buffer(self, pid, pkt, M):

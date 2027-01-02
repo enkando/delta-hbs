@@ -28,6 +28,10 @@ HSS 4$\times$15 & 4{,}228 & 693 & 717 & 741 & 789 & 838 & 891 \\
 \newcommand{\modelcells}{126}
 \newcommand{\modelmaxerr}{0.35}
 \newcommand{\modelmederr}{0.03}
+\newcommand{\modelxmss}{6}
+\newcommand{\modelmt}{51}
+\newcommand{\modellms}{11}
+\newcommand{\modelhss}{14}
 
 == sizes.tex
 XMSS-SHA2\_10\_256 & 2{,}500 & 2{,}213 & 11.5\% & 672 & 6{,}048 & 4.3 & 3.8 \\
@@ -37,6 +41,20 @@ XMSSMT-SHA2\_60/12\_256 & 27{,}688 & 2{,}286 & 91.7\% & 4{,}224 & 44{,}448 & 46.
 LMS H10, W8, $n=32$ & 1{,}452 & 1{,}167 & 19.6\% & 688 & 5{,}792 & 2.5 & 2.0 \\
 HSS $2\times$H10, W8, $n=32$ & 2{,}964 & 1{,}169 & 60.6\% & 1{,}376 & 9{,}176 & 5.0 & 2.0 \\
 HSS $4\times$H15, W8, $n=24$ & 4{,}228 & 693 & 83.6\% & 3{,}040 & 9{,}084 & 7.2 & 1.2 \\
+
+== size_facts.tex
+\newcommand{\redmin}{11.5}
+\newcommand{\redmax}{91.7}
+\newcommand{\redxmss}{11.5}
+\newcommand{\redlms}{19.6}
+\newcommand{\redmultilo}{55.4}
+\newcommand{\redmultihi}{91.7}
+\newcommand{\statemin}{672}
+\newcommand{\statemax}{4{,}224}
+\newcommand{\sigratiolo}{1.4}
+\newcommand{\sigratiohi}{6.6}
+\newcommand{\poolratiolo}{3.0}
+\newcommand{\poolratiohi}{10.5}
 
 == real.tex
 XMSS 10 & 2{,}272 & 2{,}500 & 100.0 & 98.7 (3) & 52 / 0 & 36 / 0 & 3{,}681 / 0 & 1.00 / 1 \\
@@ -58,6 +76,11 @@ HSS 4$\times$5 & 1{,}367 & 5{,}340 & 100.0 & 98.6 (3) & 200 / 0 & 104 / 0 & 10{,
 \newcommand{\realaudited}{48{,}048}
 \newcommand{\realharmless}{17}
 \newcommand{\crossidentical}{28}
+\newcommand{\realackmin}{100.0}
+\newcommand{\realpoollo}{98.6}
+\newcommand{\realpoolhi}{99.0}
+\newcommand{\realverlo}{98.6}
+\newcommand{\realverhi}{100}
 
 == grid.tex
 \multicolumn{9}{@{}l}{\emph{10\% burst loss and 5\% reordering, compact receiver}} \\
@@ -82,6 +105,7 @@ Adaptive & 98.7--99.7 & 92.3 & 46.7 & 23.4 & 8.8 & 85.3 & 42.0 & 17.5 \\
 \newcommand{\burstdeltaverlo}{54.7}\newcommand{\burstdeltaverhi}{68.0}
 \newcommand{\deltaworsexmss}{135.0}\newcommand{\deltaworselms}{122.6}
 \newcommand{\lightmin}{99.0}
+\newcommand{\rulerpoolver}{99.9}
 \newcommand{\cigood}{0.5}
 \newcommand{\cibad}{20}
 
@@ -99,6 +123,8 @@ Drop + valid ACK (5\%) & 99.7--99.8 & 91.2 & 46.1 & 23.1 & 9.2 & 84.8 & 41.7 & 1
 \newcommand{\policydiff}{0.0}
 \newcommand{\poisonverlo}{98.9}\newcommand{\poisonverhi}{99.2}
 \newcommand{\poisoncost}{0.2}
+\newcommand{\nackinflate}{65}
+\newcommand{\nackinflateset}{XMSSMT-SHA2\_60/12\_256}
 \newcommand{\fbrejected}{1{,}964}
 \newcommand{\forgedpackets}{17{,}607}
 
@@ -119,8 +145,30 @@ MT 60/12 & 109{,}148 & 3{,}345 & 2{,}990 & 2{,}999 & 32{,}342 & 2{,}804 & 36{,}6
 LMS H10 & 1{,}683 & 1{,}416 & 1{,}389 & 1{,}396 & 1{,}706 & 1{,}407 & 1{,}579 & 1{,}293 \\
 HSS 2$\times$10 & 3{,}688 & 1{,}435 & 1{,}395 & 1{,}403 & 3{,}472 & 1{,}447 & 3{,}204 & 1{,}306 \\
 HSS 4$\times$15 & 5{,}598 & 844 & 810 & 832 & 4{,}954 & 868 & 4{,}600 & 796 \\
-\midrule
-ML-DSA-44 & 2{,}960 & -- & -- & -- & 2{,}855 & -- & 2{,}642 & -- \\
-Falcon-512 & 764 & -- & -- & -- & 809 & -- & 721 & -- \\
-SLH-DSA-128s & 12{,}307 & -- & -- & -- & 9{,}200 & -- & 8{,}789 & -- \\
+
+== wire_stateless.tex
+ML-DSA-44 & 2{,}960 & 2{,}855 & 2{,}642 \\
+Falcon-512 & 764 & 809 & 721 \\
+SLH-DSA-128s & 12{,}307 & 9{,}200 & 8{,}789 \\
+
+== text_facts.tex
+\newcommand{\otscmin}{1.00}
+\newcommand{\otscmax}{1.13}
+\newcommand{\otspmin}{1.06}
+\newcommand{\otspmax}{1.18}
+\newcommand{\adwfourlo}{81.1}
+\newcommand{\adwfourhi}{91.2}
+\newcommand{\adwsixteen}{8}
+\newcommand{\adlo}{98.7}
+\newcommand{\adhi}{99.5}
+\newcommand{\adexcess}{0.2}
+\newcommand{\wirever}{27.4}
+\newcommand{\wirefull}{109{,}148}
+\newcommand{\wireack}{2{,}999}
+\newcommand{\lorastdmin}{78}
+\newcommand{\loradeltamin}{6.5}
+\newcommand{\lorastdframes}{590}
+\newcommand{\lorastdair}{27}
+\newcommand{\loradeltaframes}{49}
+\newcommand{\loradeltaair}{2.3}
 

@@ -1,1 +1,1 @@
-resultados_grid.csv 504 runs 418s
+results_grid.csv 504 runs 387s

@@ -1,10 +1,10 @@
-LMS H10: done in 33s
-HSS 2xH10: done in 84s
-XMSS 10: done in 107s
-HSS 4xH5: done in 122s
-XMSSMT 20/2: done in 235s
-XMSSMT 60/12: done in 273s
-XMSSMT 40/4: done in 313s
+LMS H10: done in 19s
+HSS 2xH10: done in 62s
+XMSS 10: done in 72s
+HSS 4xH5: done in 78s
+XMSSMT 20/2: done in 156s
+XMSSMT 60/12: done in 174s
+XMSSMT 40/4: done in 187s
 XMSS 10       ACK/4    compact  fmt_bad=0 pairs=599 bad=0 honest=962 ver=962 late=0 rej_hon=0 tam=18 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2272 std=2500 ots/ver=1.02
 XMSS 10       ACK/4    pool     fmt_bad=0 pairs=599 bad=0 honest=957 ver=957 late=0 rej_hon=0 tam=11 harmless=0 forg=0 poison=11/0 audit_fail=0 B/pkt=2271 std=2500 ots/ver=1.02
 XMSS 10       ruler 2  compact  fmt_bad=0 pairs=599 bad=0 honest=892 ver=873 late=0 rej_hon=0 tam=12 harmless=0 forg=0 poison=0/0 audit_fail=0 B/pkt=2275 std=2500 ots/ver=1.01
@@ -53,7 +53,7 @@ cross LMS H10 delta pool identical
 cross LMS H10 ruler 2 compact identical
 cross LMS H10 ACK/4 compact identical
 cross LMS H10 adaptive pool identical
-cross HSS 2xH10 delta pool DIFFERENT
+cross HSS 2xH10 delta pool identical
 cross HSS 2xH10 ruler 2 compact identical
 cross HSS 2xH10 ACK/4 compact identical
 cross HSS 2xH10 adaptive pool DIFFERENT
@@ -61,10 +61,10 @@ cross HSS 4xH5 delta pool DIFFERENT
 cross HSS 4xH5 ruler 2 compact identical
 cross HSS 4xH5 ACK/4 compact identical
 cross HSS 4xH5 adaptive pool DIFFERENT
-HSS 2xH10 delta pool True 2885 2950
+HSS 2xH10 delta pool True 2950 2950
 HSS 2xH10 ruler 2 compact True 2711 2711
 HSS 2xH10 ACK/4 compact True 2865 2865
-HSS 2xH10 adaptive pool True 2709 2749
+HSS 2xH10 adaptive pool True 2729 2749
 HSS 4xH5 delta pool True 2529 3059
 HSS 4xH5 ruler 2 compact True 3218 3218
 HSS 4xH5 ACK/4 compact True 3204 3204

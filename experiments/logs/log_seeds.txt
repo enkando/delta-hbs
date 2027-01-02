@@ -1,1 +1,1 @@
-resultados_sementes.csv 504 runs 489s
+results_seeds.csv 504 runs 480s

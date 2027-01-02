@@ -33,7 +33,7 @@ def fam(k):
 
 # ---- Table: sizes without loss (formats) -------------------------------------------------
 MEM = {r["scheme"]: r for r in csv.DictReader(open("results_memory.csv"))}
-L = []
+L = []; RED = {}; MEMR = {}
 for k in PAPER:
     f = D.FORMATS[k]
     last = (1 << f.H) if f.d == 1 else (1 << 16)
@@ -41,14 +41,28 @@ for k in PAPER:
     state = f.d * (2 * f.hp + 1) * f.n + (16 * f.d if f.fam != "xmss" else 0)
     pool = MEM[k]["pool_max"]
     air = {r["scheme"]: r for r in rows("results_lora.csv") if r["dr"] == "SF7"}[k]
+    RED[k] = (f.d, 100 * (1 - avg / f.std)); MEMR[k] = (state, f.std / state, int(pool) / state)
     L.append(f"{f.label} & {num(f.std)} & {num(avg)} & {100 * (1 - avg / f.std):.1f}\\% & {num(state)} & {num(int(pool))}"
              f" & {float(air['std_air_s']):.1f} & {float(air['delta_air_s']):.1f} \\\\")
 write("sizes.tex", L)
+multi = [v for d, v in RED.values() if d > 1]
+write("size_facts.tex", [f"\\newcommand{{\\redmin}}{{{min(v for _, v in RED.values()):.1f}}}",
+                         f"\\newcommand{{\\redmax}}{{{max(v for _, v in RED.values()):.1f}}}",
+                         f"\\newcommand{{\\redxmss}}{{{RED['XMSS 10'][1]:.1f}}}",
+                         f"\\newcommand{{\\redlms}}{{{RED['LMS H10'][1]:.1f}}}",
+                         f"\\newcommand{{\\redmultilo}}{{{min(multi):.1f}}}",
+                         f"\\newcommand{{\\redmultihi}}{{{max(multi):.1f}}}",
+                         f"\\newcommand{{\\statemin}}{{{num(min(v[0] for v in MEMR.values()))}}}",
+                         f"\\newcommand{{\\statemax}}{{{num(max(v[0] for v in MEMR.values()))}}}",
+                         f"\\newcommand{{\\sigratiolo}}{{{min(v[1] for v in MEMR.values()):.1f}}}",
+                         f"\\newcommand{{\\sigratiohi}}{{{max(v[1] for v in MEMR.values()):.1f}}}",
+                         f"\\newcommand{{\\poolratiolo}}{{{min(v[2] for v in MEMR.values()):.1f}}}",
+                         f"\\newcommand{{\\poolratiohi}}{{{max(v[2] for v in MEMR.values()):.1f}}}"])
 
 # ---- Table: real signatures ----------------------------------------------------------------
 R = rows("results_real.csv")
 g = {(r["scheme"], r["session"], r["receiver"]): r for r in R}
-L = []
+L = []; VA, VB = [], []
 for k in REAL:
     a, b = g[(k, "ACK/4", "compact")], g[(k, "ruler 2", "pool")]
     allr = [r for r in R if r["scheme"] == k]
@@ -64,6 +78,7 @@ for k in REAL:
     va = 100 * (int(a["verified"]) - int(a["tam_accepted_harmless"])) / int(a["honest"])
     vb = 100 * (int(b["verified"]) - int(b["tam_accepted_harmless"])) / int(b["honest"])
     ots = int(a["ots"]) / max(1, int(a["verified"]) + int(a["tampered"]))
+    VA.append(va); VB.append(vb)
     L.append(f"{SHORT[k]} & {num(int(a['bytes']) / int(a['sent']))} & {num(f.std)} & {va:.1f} & {vb:.1f} ({b['acc_late']}) & "
              f"{tam} / {forg} & {pz} / {pacc} & {num(ver)} / {aud} & {ots:.2f} / {f.d} \\\\")
 write("real.tex", L)
@@ -79,7 +94,10 @@ write("real_facts.tex", [f"\\newcommand{{\\realpairs}}{{{num(pairs)}}}", f"\\new
                          f"\\newcommand{{\\realforged}}{{{num(sum(int(r['poison']) for r in R))}}}",
                          f"\\newcommand{{\\realaudited}}{{{num(sum(int(r['verified']) for r in R))}}}",
                          f"\\newcommand{{\\realharmless}}{{{sum(int(r['tam_accepted_harmless']) for r in R)}}}",
-                         f"\\newcommand{{\\crossidentical}}{{{sum(1 for c in C if c['identical_decisions'] == 'True')}}}"])
+                         f"\\newcommand{{\\crossidentical}}{{{sum(1 for c in C if c['identical_decisions'] == 'True')}}}",
+                         f"\\newcommand{{\\realackmin}}{{{min(VA):.1f}}}",
+                         f"\\newcommand{{\\realpoollo}}{{{min(VB):.1f}}}", f"\\newcommand{{\\realpoolhi}}{{{max(VB):.1f}}}",
+                         f"\\newcommand{{\\realverlo}}{{{min(VA + VB):.1f}}}", f"\\newcommand{{\\realverhi}}{{{max(VA + VB):g}}}"])
 
 # ---- Tables from the symbolic runs -----------------------------------------------------------
 def rel(r):
@@ -157,6 +175,8 @@ x = [rel(rows_) for rows_ in [load_grid("results_grid.csv", "10% ind.")[("delta"
 facts.append(f"\\newcommand{{\\deltaworsexmss}}{{{x[0]:.1f}}}\\newcommand{{\\deltaworselms}}{{{x[1]:.1f}}}")
 v1 = [float(G1[(s, "compact")][k]["verified_pct"]) for s in STR9 if s not in ("delta", "key 16") for k in PAPER]
 facts.append(f"\\newcommand{{\\lightmin}}{{{min(v1):.1f}}}")
+vr = [float(Gb[("ruler 4", "pool")][k]["verified_pct"]) for k in PAPER]
+facts.append(f"\\newcommand{{\\rulerpoolver}}{{{min(vr):.1f}}}")
 facts.append(f"\\newcommand{{\\cigood}}{{{max(max(float(r['verified_ci95']), float(r['cost_ci95'])) for r in good):.1f}}}")
 facts.append(f"\\newcommand{{\\cibad}}{{{max(float(r['verified_ci95']) for r in bad_):.0f}}}")
 write("grid_facts.tex", facts)
@@ -248,14 +268,19 @@ def cw(v, s, p, q, R_):
     return num(ga[k]) if k in ga else "--"
 
 
+STATELESS = ("ML-DSA-44", "Falcon-512", "SLH-DSA-128s")
 L = []
 for v, lab in order:
-    if v == "ML-DSA-44":
-        L.append("\\midrule")
+    if v in STATELESS:
+        continue
     c = [cw(v, s, "LoRaWAN", "0.01", "0") for s in ("full", "ruler 2", "nack 1", "ack 4")] + \
         [cw(v, s, "LoRaWAN", "0.01", "3") for s in ("full", "ack 4")] + [cw(v, s, "UDP/IPv6", "0.01", "0") for s in ("full", "ack 4")]
     L.append(lab + " & " + " & ".join(c) + " \\\\")
 write("wire.tex", L)
+# stateless baselines: only the standard signature exists, so they get their own rows and columns
+L = [lab + " & " + " & ".join([cw(v, "full", "LoRaWAN", "0.01", "0"), cw(v, "full", "LoRaWAN", "0.01", "3"),
+                              cw(v, "full", "UDP/IPv6", "0.01", "0")]) + " \\\\" for v, lab in order if v in STATELESS]
+write("wire_stateless.tex", L)
 # ---- numbers quoted in the text ----------------------------------------------------------------
 # OTS verifications per accepted signature, as in real.tex: compact with ACK/4 and pool with the ruler
 def ots_per(r):
@@ -294,6 +319,6 @@ write("text_facts.tex", [
     f"\\newcommand{{\\loradeltaframes}}{{{float(lr12['delta_frames']):.0f}}}",
     f"\\newcommand{{\\loradeltaair}}{{{float(lr12['delta_air_s']) / 60:.1f}}}"])
 
-for n in ("multi.tex", "multi_facts.tex", "model.tex", "model_facts.tex", "sizes.tex", "real.tex", "real_facts.tex", "grid.tex", "grid_facts.tex", "attacks.tex", "attack_facts.tex", "lora.tex", "wire.tex", "text_facts.tex"):
+for n in ("multi.tex", "multi_facts.tex", "model.tex", "model_facts.tex", "sizes.tex", "size_facts.tex", "real.tex", "real_facts.tex", "grid.tex", "grid_facts.tex", "attacks.tex", "attack_facts.tex", "lora.tex", "wire.tex", "wire_stateless.tex", "text_facts.tex"):
     print("==", n)
     print(open(OUT + n, encoding="utf8").read())

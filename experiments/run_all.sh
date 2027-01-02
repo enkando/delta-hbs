@@ -21,4 +21,5 @@ log model;    python exp_model.py             > logs/log_model.txt 2>&1
 log multi;    python -u exp_multi.py          > logs/log_multi.txt 2>&1
 log wire;     python resync_arq_sim.py results_retransmission.csv > logs/log_wire.txt 2>&1
 log tables;   python gen_tables.py            > logs/log_tables.txt 2>&1
+log figures;  python gen_figures.py           > logs/log_figures.txt 2>&1
 log done
