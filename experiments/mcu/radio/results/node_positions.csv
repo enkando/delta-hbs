@@ -1,0 +1,17 @@
+site,node,x,y,z
+grenoble,m3-30,38.35,26.76,-0.04
+grenoble,m3-80,11.02,26.76,-0.04
+grenoble,m3-10,26.35,26.76,-0.04
+grenoble,m3-81,10.42,26.76,-0.04
+grenoble,nucleo-wl55jc-2,12.4,32.02,2.58
+grenoble,nucleo-wl55jc-1,13.36,31.97,2.58
+strasbourg,openmoteb-5,1,8,0.5
+strasbourg,openmoteb-13,1,6,0.5
+strasbourg,openmoteb-6,3,8,0.5
+strasbourg,openmoteb-14,3,6,0.5
+strasbourg,dwm1001-1,0,8,1.5
+strasbourg,dwm1001-6,2,6,1.5
+strasbourg,openmoteb-9,0,7,0.5
+strasbourg,openmoteb-10,2,7,0.5
+strasbourg,openmoteb-1,0,9,0.5
+strasbourg,openmoteb-2,2,9,0.5

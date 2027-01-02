@@ -76,7 +76,9 @@ static int send_frame(const uint8_t *data, size_t len) {
       else if (m.type == GNRC_NETAPI_MSG_TYPE_RCV) gnrc_pktbuf_release(m.content.ptr);   /* not expected here */
     }
     if (got_err && counts_ok == 0) { ztimer_sleep(ZTIMER_USEC, (uint32_t)((len + 20) * 8ULL * 1000000ULL / bitrate)); break; }
-    if (got_err && counts_ok < 0 && ztimer_now(ZTIMER_MSEC) - t0 > 2000) { counts_ok = 0; break; }   /* learn: no counters */
+    if (got_err && counts_ok < 0 && ztimer_now(ZTIMER_MSEC) - t0 > 2000) {          /* learn: no counters */
+      counts_ok = 0; t0 = ztimer_now(ZTIMER_MSEC) - (uint32_t)((len + 20) * 8ULL * 1000ULL / bitrate + 1); break;   /* this wait was not time on air */
+    }
     if (!got_err) continue;
     ztimer_sleep(ZTIMER_MSEC, 1);
   }

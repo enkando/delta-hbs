@@ -111,3 +111,51 @@ ConnectionRefusedError: [Errno 111] Connection refused
     ~~~~~~~~~~~~^^^^
 ConnectionRefusedError: [Errno 111] Connection refused
 10:13:42 m3-lossy__LMS_H10__ack attempt=1 ok=True 216s done LMS H10 ack - fb=ack N=60 in 210s 
+skip m3-lossy__XMSS_10__full
+skip m3-lossy__XMSS_10__delta
+skip m3-lossy__XMSS_10__ruler2
+skip m3-lossy__XMSS_10__nack
+skip m3-lossy__XMSS_10__ack
+skip m3-lossy__XMSSMT_20-2__full
+skip m3-lossy__XMSSMT_20-2__delta
+skip m3-lossy__XMSSMT_20-2__ruler2
+skip m3-lossy__XMSSMT_20-2__nack
+skip m3-lossy__XMSSMT_20-2__ack
+skip m3-lossy__LMS_H10__full
+skip m3-lossy__LMS_H10__delta
+skip m3-lossy__LMS_H10__ruler2
+skip m3-lossy__LMS_H10__nack
+skip m3-lossy__LMS_H10__ack
+21:39:21 m3-lossy__HSS_2xH10__full attempt=0 ok=True 370s start=1798835591.089 end=1798835961.024 done HSS 2xH10 full - fb=none N=60 in 364s 
+21:39:21 m3-lossy__HSS_2xH10__delta attempt=0 ok=False 0s start=1798835961.024 end=1798835961.145  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+21:42:45 m3-lossy__HSS_2xH10__delta attempt=1 ok=True 199s start=1798835966.146 end=1798836165.032 done HSS 2xH10 delta - fb=none N=60 in 193s 
+21:42:45 m3-lossy__HSS_2xH10__ruler2 attempt=0 ok=False 0s start=1798836165.032 end=1798836165.127  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+21:46:13 m3-lossy__HSS_2xH10__ruler2 attempt=1 ok=True 203s start=1798836170.127 end=1798836373.572 done HSS 2xH10 ruler 2 fb=none N=60 in 198s 
+21:46:13 m3-lossy__HSS_2xH10__nack attempt=0 ok=False 0s start=1798836373.572 end=1798836373.689  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+21:49:34 m3-lossy__HSS_2xH10__nack attempt=1 ok=True 196s start=1798836378.689 end=1798836574.843 done HSS 2xH10 nack - fb=nack N=60 in 191s 
+21:49:34 m3-lossy__HSS_2xH10__ack attempt=0 ok=False 0s start=1798836574.843 end=1798836574.957  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+21:53:04 m3-lossy__HSS_2xH10__ack attempt=1 ok=True 204s start=1798836579.957 end=1798836784.377 done HSS 2xH10 ack - fb=ack N=60 in 199s 

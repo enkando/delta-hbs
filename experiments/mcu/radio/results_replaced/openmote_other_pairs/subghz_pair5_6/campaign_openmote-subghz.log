@@ -1,0 +1,39 @@
+16:43:53 openmote-subghz__XMSS_10__full attempt=0 ok=True 1791s done XMSS 10 full - fb=none N=20 in 1786s 
+16:43:53 openmote-subghz__XMSS_10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+Traceback (most recent call last):
+  File "~/dhbs/radio/campaign.py", line 42, in <module>
+    break
+    
+  File "~/dhbs/radio/campaign.py", line 34, in main
+    try:
+    
+        r = subprocess.run([sys.executable, os.path.join(HERE, "radio_driver.py"), tx, rx, s, st, arg, fb, str(k), str(n), out] + opts,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 2129, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['/usr/bin/python3', '~/dhbs/radio/radio_driver.py', 'openmoteb-5', 'openmoteb-6', 'XMSS 10', 'delta', '-', 'none', '1', '20', '~/dhbs/radio/out/openmote-subghz__XMSS_10__delta.csv', '--netif', '1', '--chan', '0', '--duty', '10', '--bitrate', '50000']' timed out after 3600 seconds
+skip openmote-subghz__XMSS_10__full
+17:48:41 openmote-subghz__XMSS_10__delta attempt=0 ok=False 0s start=1798822121.664 end=1798822121.730  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused

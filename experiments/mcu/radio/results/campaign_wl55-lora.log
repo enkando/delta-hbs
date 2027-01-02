@@ -1,41 +1,153 @@
-08:16:27 wl55-lora__LMS_H10__full attempt=0 ok=True 534s done LMS H10 full - fb=none N=20 in 529s 
-08:16:27 wl55-lora__LMS_H10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+16:25:40 wl55-lora__XMSS_10__full attempt=0 ok=True 902s done XMSS 10 full - fb=none N=20 in 897s 
+16:25:41 wl55-lora__XMSS_10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/socket.py", line 864, in create_connection
     raise exceptions[0]
   File "/usr/lib/python3.13/socket.py", line 849, in create_connection
     sock.connect(sa)
     ~~~~~~~~~~~~^^^^
 ConnectionRefusedError: [Errno 111] Connection refused
-08:24:02 wl55-lora__LMS_H10__ruler2 attempt=1 ok=True 450s done LMS H10 ruler 2 fb=none N=20 in 445s 
-08:24:02 wl55-lora__LMS_H10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+16:39:08 wl55-lora__XMSS_10__delta attempt=1 ok=True 803s done XMSS 10 delta - fb=none N=20 in 798s 
+16:39:08 wl55-lora__XMSS_10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/socket.py", line 864, in create_connection
     raise exceptions[0]
   File "/usr/lib/python3.13/socket.py", line 849, in create_connection
     sock.connect(sa)
     ~~~~~~~~~~~~^^^^
 ConnectionRefusedError: [Errno 111] Connection refused
-08:31:40 wl55-lora__LMS_H10__ack attempt=1 ok=True 453s done LMS H10 ack - fb=ack N=20 in 448s 
-08:31:40 wl55-lora__HSS_2xH10__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+16:52:50 wl55-lora__XMSS_10__ruler2 attempt=1 ok=True 817s done XMSS 10 ruler 2 fb=none N=20 in 812s 
+16:52:50 wl55-lora__XMSS_10__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/socket.py", line 864, in create_connection
     raise exceptions[0]
   File "/usr/lib/python3.13/socket.py", line 849, in create_connection
     sock.connect(sa)
     ~~~~~~~~~~~~^^^^
 ConnectionRefusedError: [Errno 111] Connection refused
-08:49:18 wl55-lora__HSS_2xH10__full attempt=1 ok=True 1052s done HSS 2xH10 full - fb=none N=20 in 1047s 
-08:49:18 wl55-lora__HSS_2xH10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+17:06:18 wl55-lora__XMSS_10__nack attempt=1 ok=True 803s done XMSS 10 nack - fb=nack N=20 in 798s 
+17:06:18 wl55-lora__XMSS_10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/socket.py", line 864, in create_connection
     raise exceptions[0]
   File "/usr/lib/python3.13/socket.py", line 849, in create_connection
     sock.connect(sa)
     ~~~~~~~~~~~~^^^^
 ConnectionRefusedError: [Errno 111] Connection refused
-08:57:19 wl55-lora__HSS_2xH10__ruler2 attempt=1 ok=True 476s done HSS 2xH10 ruler 2 fb=none N=20 in 471s 
-08:57:19 wl55-lora__HSS_2xH10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+17:20:04 wl55-lora__XMSS_10__ack attempt=1 ok=True 821s done XMSS 10 ack - fb=ack N=20 in 816s 
+17:20:04 wl55-lora__XMSSMT_20-2__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/socket.py", line 864, in create_connection
     raise exceptions[0]
   File "/usr/lib/python3.13/socket.py", line 849, in create_connection
     sock.connect(sa)
     ~~~~~~~~~~~~^^^^
 ConnectionRefusedError: [Errno 111] Connection refused
-09:05:24 wl55-lora__HSS_2xH10__ack attempt=1 ok=True 480s done HSS 2xH10 ack - fb=ack N=20 in 475s 
+17:49:15 wl55-lora__XMSSMT_20-2__full attempt=1 ok=True 1746s done XMSSMT 20/2 full - fb=none N=20 in 1741s 
+17:49:15 wl55-lora__XMSSMT_20-2__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:03:25 wl55-lora__XMSSMT_20-2__delta attempt=1 ok=True 845s done XMSSMT 20/2 delta - fb=none N=20 in 840s 
+18:03:25 wl55-lora__XMSSMT_20-2__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:17:49 wl55-lora__XMSSMT_20-2__ruler2 attempt=1 ok=True 859s done XMSSMT 20/2 ruler 2 fb=none N=20 in 854s 
+18:17:49 wl55-lora__XMSSMT_20-2__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:31:59 wl55-lora__XMSSMT_20-2__nack attempt=1 ok=True 845s done XMSSMT 20/2 nack - fb=nack N=20 in 840s 
+18:31:59 wl55-lora__XMSSMT_20-2__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:46:27 wl55-lora__XMSSMT_20-2__ack attempt=1 ok=True 863s done XMSSMT 20/2 ack - fb=ack N=20 in 858s 
+18:46:27 wl55-lora__LMS_H10__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:55:30 wl55-lora__LMS_H10__full attempt=1 ok=True 538s done LMS H10 full - fb=none N=20 in 533s 
+18:55:30 wl55-lora__LMS_H10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+19:02:56 wl55-lora__LMS_H10__delta attempt=1 ok=True 441s done LMS H10 delta - fb=none N=20 in 436s 
+19:02:56 wl55-lora__LMS_H10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+19:10:35 wl55-lora__LMS_H10__ruler2 attempt=1 ok=True 454s done LMS H10 ruler 2 fb=none N=20 in 449s 
+19:10:35 wl55-lora__LMS_H10__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+19:18:02 wl55-lora__LMS_H10__nack attempt=1 ok=True 441s done LMS H10 nack - fb=nack N=20 in 436s 
+19:18:02 wl55-lora__LMS_H10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+19:25:44 wl55-lora__LMS_H10__ack attempt=1 ok=True 458s done LMS H10 ack - fb=ack N=20 in 453s 
+19:25:44 wl55-lora__HSS_2xH10__full attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+19:43:26 wl55-lora__HSS_2xH10__full attempt=1 ok=True 1057s done HSS 2xH10 full - fb=none N=20 in 1051s 
+19:43:26 wl55-lora__HSS_2xH10__delta attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+19:51:19 wl55-lora__HSS_2xH10__delta attempt=1 ok=True 468s done HSS 2xH10 delta - fb=none N=20 in 463s 
+19:51:19 wl55-lora__HSS_2xH10__ruler2 attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+20:00:16 wl55-lora__HSS_2xH10__ruler2 attempt=1 ok=True 532s done HSS 2xH10 ruler 2 fb=none N=20 in 527s 
+20:00:16 wl55-lora__HSS_2xH10__nack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+20:08:09 wl55-lora__HSS_2xH10__nack attempt=1 ok=True 468s done HSS 2xH10 nack - fb=nack N=20 in 463s 
+20:08:09 wl55-lora__HSS_2xH10__ack attempt=0 ok=False 0s  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+20:16:18 wl55-lora__HSS_2xH10__ack attempt=1 ok=True 484s done HSS 2xH10 ack - fb=ack N=20 in 479s 

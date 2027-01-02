@@ -90,7 +90,9 @@ def main():
             # receiver accepts it, and every attempt is counted on air; later packets are sent once.
             tries += 1
             for k in range(0, len(data), 180):
-                T.cmd("D " + base64.b64encode(data[k:k + 180]).decode())
+                ack = T.cmd("D " + base64.b64encode(data[k:k + 180]).decode())
+            if int(ack.split()[1]) != len(data):              # the board's packet buffer must hold the whole packet
+                raise RuntimeError(f"{a.tx}: packet buffer holds {ack.split()[1]} of {len(data)} bytes")
             T.send(f"S {seq}")
             td, got = T.expect(f"TXDONE seq={seq}", 1800)
             fbs = [l for l in got if l.startswith("FB ")]

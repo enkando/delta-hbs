@@ -2,13 +2,16 @@
 Per job: packets sent, delivered (all frames arrived), verified (accepted), frames and bytes on air
 (Delta-HBS packet + message + 4-byte fragment header per frame; feedback frames of 12 bytes, without tag),
 bytes on air per verified signature relative to the standard signature, packet time and verification time."""
-import csv, glob, os, statistics as st, sys
+import csv, glob, math, os, statistics as st, sys
 OUT_TEX = os.environ.get("DHBS_TABLES", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tables"))
 os.makedirs(OUT_TEX, exist_ok=True)
 RADIO = {"m3-802154": "802.15.4, 2.4 GHz (M3)", "m3-lossy": "802.15.4, 2.4 GHz (M3, 12 m, -3 dBm)", "openmote-24": "802.15.4, 2.4 GHz (OpenMote-B)",
          "openmote-subghz": "802.15.4, sub-GHz (OpenMote-B)", "dwm1001-ble": "BLE 1M PHY (DWM1001)",
          "wl55-lora": "LoRa SF7 (Nucleo-WL55JC)"}
 STRAT = {"full": "standard", "delta": "plain delta", "ruler2": "ruler 2", "nack": "NACK", "ack": "ACK/4"}
+PAIRS = {"m3-802154": ("m3-80", "m3-81"), "m3-lossy": ("m3-10", "m3-30"), "openmote-24": ("openmoteb-9", "openmoteb-10"),
+         "openmote-subghz": ("openmoteb-1", "openmoteb-2"), "dwm1001-ble": ("dwm1001-1", "dwm1001-6"),
+         "wl55-lora": ("nucleo-wl55jc-1", "nucleo-wl55jc-2")}        # transmitter, receiver of each link
 MSGLEN = 33                      # u8 length + 32-byte message carried with every packet
 def job(path):
     prof, s, strat = os.path.basename(path)[:-4].split("__")
@@ -110,6 +113,11 @@ def tex(rows, SRC):
         F["repver"] = f'{100 * j["verified"] / j["n"]:.0f}'
         F["repcost"] = f'{100 * j["bytes_per_verified"] / st["bytes_per_verified"]:.0f}'
         F["repnacks"] = str(sum(1 for r in csv.DictReader(open(rp)) if "N" in r["fb"]))
+    pos = {r["node"]: (float(r["x"]), float(r["y"]), float(r["z"])) for r in csv.DictReader(open(os.path.join(SRC, "node_positions.csv")))}
+    dist = {p: math.dist(pos[a], pos[b]) for p, (a, b) in PAIRS.items()}
+    sd = [dist[p] for p in {r["radio"] for r in short}]
+    F["radiodistlo"], F["radiodisthi"] = f"{min(sd):.1f}", f"{max(sd):.1f}"
+    F["lossydist"] = f"{dist['m3-lossy']:.0f}"
     open(os.path.join(OUT_TEX, "radio_facts.tex"), "w").write("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in F.items()))
     print(F)
 

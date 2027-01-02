@@ -1,0 +1,138 @@
+18:25:37 openmote-24__XMSS_10__full attempt=0 ok=True 350s start=1798823987.984 end=1798824337.491 done XMSS 10 full - fb=none N=60 in 345s 
+18:25:37 openmote-24__XMSS_10__delta attempt=0 ok=False 0s start=1798824337.491 end=1798824337.570  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:30:41 openmote-24__XMSS_10__delta attempt=1 ok=True 299s start=1798824342.570 end=1798824641.284 done XMSS 10 delta - fb=none N=60 in 294s 
+18:30:41 openmote-24__XMSS_10__ruler2 attempt=0 ok=False 0s start=1798824641.284 end=1798824641.364  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:36:07 openmote-24__XMSS_10__ruler2 attempt=1 ok=True 321s start=1798824646.364 end=1798824967.827 done XMSS 10 ruler 2 fb=none N=60 in 317s 
+18:36:07 openmote-24__XMSS_10__nack attempt=0 ok=False 0s start=1798824967.827 end=1798824967.903  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:38:52 openmote-24__XMSS_10__nack attempt=1 ok=False 159s start=1798824972.903 end=1798825132.024   "~/dhbs/radio/radio_driver.py", line 40, in cmd
+    if l is None: raise RuntimeError(f"{self.host}: no OK for {line[:40]}")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: openmoteb-9: no OK for D E3RlbGVtZXRyeSByZWNvcmQgMjIBAAAAFsNE7t
+18:38:57 openmote-24__XMSS_10__nack attempt=2 ok=False 0s start=1798825137.024 end=1798825137.104  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:39:02 openmote-24__XMSS_10__ack attempt=0 ok=False 0s start=1798825142.105 end=1798825142.184  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:39:07 openmote-24__XMSS_10__ack attempt=1 ok=False 0s start=1798825147.184 end=1798825147.260  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:39:12 openmote-24__XMSS_10__ack attempt=2 ok=False 0s start=1798825152.260 end=1798825152.332  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:39:17 openmote-24__XMSSMT_20-2__full attempt=0 ok=False 0s start=1798825157.332 end=1798825157.407  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:39:22 openmote-24__XMSSMT_20-2__full attempt=1 ok=False 0s start=1798825162.407 end=1798825162.481  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:39:27 openmote-24__XMSSMT_20-2__full attempt=2 ok=False 0s start=1798825167.481 end=1798825167.562  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:39:36 openmote-24__XMSSMT_20-2__delta attempt=0 ok=False 4s start=1798825172.562 end=1798825176.861  le}")
+    ~~~~~~^^^^^^^^^^^^^
+  File "~/dhbs/radio/radio_driver.py", line 40, in cmd
+    if l is None: raise RuntimeError(f"{self.host}: no OK for {line[:40]}")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: openmoteb-9: no OK for R tx
+18:39:46 openmote-24__XMSSMT_20-2__delta attempt=1 ok=False 4s start=1798825181.861 end=1798825186.161  le}")
+    ~~~~~~^^^^^^^^^^^^^
+  File "~/dhbs/radio/radio_driver.py", line 40, in cmd
+    if l is None: raise RuntimeError(f"{self.host}: no OK for {line[:40]}")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: openmoteb-9: no OK for R tx
+18:39:55 openmote-24__XMSSMT_20-2__delta attempt=2 ok=False 4s start=1798825191.161 end=1798825195.458  le}")
+    ~~~~~~^^^^^^^^^^^^^
+  File "~/dhbs/radio/radio_driver.py", line 40, in cmd
+    if l is None: raise RuntimeError(f"{self.host}: no OK for {line[:40]}")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: openmoteb-9: no OK for R tx
+skip openmote-24__XMSS_10__full
+skip openmote-24__XMSS_10__delta
+skip openmote-24__XMSS_10__ruler2
+18:46:09 openmote-24__XMSS_10__nack attempt=0 ok=True 324s start=1798825245.496 end=1798825569.397 done XMSS 10 nack - fb=nack N=60 in 319s 
+18:46:09 openmote-24__XMSS_10__ack attempt=0 ok=False 0s start=1798825569.397 end=1798825569.470  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+18:51:13 openmote-24__XMSS_10__ack attempt=1 ok=True 299s start=1798825574.470 end=1798825873.721 done XMSS 10 ack - fb=ack N=60 in 295s 
+18:51:13 openmote-24__XMSSMT_20-2__full attempt=0 ok=False 0s start=1798825873.721 end=1798825873.809  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+19:14:44 openmote-24__XMSSMT_20-2__full attempt=1 ok=True 1406s start=1798825878.809 end=1798827284.771 done XMSSMT 20/2 full - fb=none N=60 in 1401s 
+19:14:44 openmote-24__XMSSMT_20-2__delta attempt=0 ok=False 0s start=1798827284.771 end=1798827284.857  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+19:34:15 openmote-24__XMSSMT_20-2__delta attempt=1 ok=True 1166s start=1798827289.857 end=1798828455.691 done XMSSMT 20/2 delta - fb=none N=60 in 1161s 
+19:34:15 openmote-24__XMSSMT_20-2__ruler2 attempt=0 ok=False 0s start=1798828455.691 end=1798828455.775  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+19:46:17 openmote-24__XMSSMT_20-2__ruler2 attempt=1 ok=True 717s start=1798828460.775 end=1798829177.279 done XMSSMT 20/2 ruler 2 fb=none N=60 in 712s 
+19:46:17 openmote-24__XMSSMT_20-2__nack attempt=0 ok=False 0s start=1798829177.279 end=1798829177.363  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
