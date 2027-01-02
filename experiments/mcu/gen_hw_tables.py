@@ -9,7 +9,7 @@ BOARDS = [("iotlab-m3", "IoT-LAB M3", "STM32F103, Cortex-M3", 72, "802.15.4 (AT8
           ("nucleo-wl55jc", "Nucleo-WL55JC", "STM32WL55, Cortex-M4", 48, "LoRa (SX126x)"),
           ("dwm1001", "DWM1001", "nRF52832, Cortex-M4F", 64, "BLE PHY, UWB (DW1000)"),
           ("a8", "IoT-LAB A8", "AM3505, Cortex-A8, Linux", 600, "802.15.4 (AT86RF231)"),
-          ("rpi3", "Raspberry Pi 3", "BCM2837, Cortex-A53, Linux$^\\dagger$", 600, "802.15.4 (AT86RF233)")]
+          ("rpi3", "Raspberry Pi 3", "BCM2837, Cortex-A53, Linux", 600, "802.15.4 (AT86RF233)")]
 SETS = ["XMSS 10", "XMSSMT 20/2", "XMSSMT 40/4", "XMSSMT 60/12", "LMS H10", "HSS 2xH10", "HSS 4xH5"]
 NAME = {"XMSS 10": "XMSS 10", "XMSSMT 20/2": "\\XMT{} 20/2", "XMSSMT 40/4": "\\XMT{} 40/4", "XMSSMT 60/12": "\\XMT{} 60/12",
         "LMS H10": "LMS H10", "HSS 2xH10": "HSS 2$\\times$H10", "HSS 4xH5": "HSS 4$\\times$H5"}
